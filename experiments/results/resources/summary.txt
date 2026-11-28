@@ -1,0 +1,24 @@
+== substrate rate50 reps=3
+  node      x3: CPU mean   15.0±0.5%  peak   42.6%  RSS mean   196.3±1.4 MiB  peak   246.3 MiB
+  _totalcpu: 45.0 ± 1.5 (n=3)
+  _totalmem: 588.9 ± 4.2 (n=3)
+  _growMiB: 36.2 ± 0.3 (n=3)
+== substrate rate200 reps=3
+  node      x3: CPU mean   32.0±0.5%  peak  156.9%  RSS mean   224.8±2.5 MiB  peak   369.3 MiB
+  _totalcpu: 96.0 ± 1.6 (n=3)
+  _totalmem: 674.5 ± 7.4 (n=3)
+  _growMiB: 119.0 ± 0.9 (n=3)
+== fabric rate50 reps=3
+  chaincode x2: CPU mean    9.3±0.2%  peak   19.6%  RSS mean    10.9±0.1 MiB  peak    12.5 MiB
+  orderer   x1: CPU mean    6.5±0.5%  peak   14.5%  RSS mean    83.2±0.8 MiB  peak   100.9 MiB
+  peer      x2: CPU mean   29.8±1.2%  peak   69.4%  RSS mean   137.4±2.0 MiB  peak   144.0 MiB
+  _totalcpu: 84.8 ± 2.4 (n=3)
+  _totalmem: 379.8 ± 3.9 (n=3)
+  _growMiB: 33.2 ± 2.3 (n=3)
+== fabric rate200 reps=3
+  chaincode x2: CPU mean   33.8±0.1%  peak   74.0%  RSS mean    11.4±0.2 MiB  peak    13.3 MiB
+  orderer   x1: CPU mean   29.5±2.0%  peak   68.3%  RSS mean   174.7±1.9 MiB  peak   215.2 MiB
+  peer      x2: CPU mean  101.9±0.7%  peak  248.2%  RSS mean   278.1±7.1 MiB  peak   301.0 MiB
+  _totalcpu: 300.8 ± 1.1 (n=3)
+  _totalmem: 753.7 ± 12.8 (n=3)
+  _growMiB: 127.0 ± 0.1 (n=3)

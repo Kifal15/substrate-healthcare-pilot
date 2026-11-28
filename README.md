@@ -162,6 +162,7 @@ Each sweep prints where it writes its results. Section, table and figure numbers
 | E6: network delay | `sudo experiments/e6/sweep.sh` | 3, 5 and 7 nodes × 0, 25 and 100 ms one-way delay × 3 repetitions, 50 tx/s for 120 s | Section 5.6, Table 14, Fig. 10 |
 | E3: function cost | `experiments/benchmarks/run.sh` (needs a benchmark build, see below) | All 21 healthcare functions, Substrate benchmarking tool | Section 5.7, Table 15 |
 | Fabric baseline | `sg docker -c "experiments/fabric/sweep.sh"` | 10–1,000 tx/s × 3 repetitions, block-setting variants, capacity, Caliper check | Section 5.8, Tables 16–18 |
+| Resource use | `sg docker -c "experiments/resources/sweep.sh"` | CPU and memory of Substrate (3 nodes) and Fabric at 50 and 200 tx/s × 3 repetitions | Section 5.8, Table 18 |
 
 Running `experiments/e4/sweep.sh` or `experiments/e5/sweep.sh` without `PARTS` runs all of its parts.
 Every sweep accepts environment variables to make it smaller, which is the quickest way to test the setup:
@@ -224,6 +225,7 @@ To aggregate a new run, pass the folder its sweep wrote, for example
 | `e5-storage/` | Storage cost, capacity, erasure and encryption-cost runs |
 | `e6-network-delay/` | Runs with 0, 25 and 100 ms of added delay |
 | `fabric-baseline/` | Fabric runs, including the Caliper check |
+| `resources/` | Resource-use samples per run and `summary.txt` (from `experiments/resources/aggregate.py`) |
 | `analysis/` | Block-model fit, all tables (`tables.md`) and all figures |
 
 Each sweep folder contains a `sweep.txt` with the git commit, settings and clock status of that sweep,
