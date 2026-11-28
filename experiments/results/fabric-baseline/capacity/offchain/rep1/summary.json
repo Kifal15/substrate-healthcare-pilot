@@ -1,0 +1,137 @@
+{
+  "label": "fabric profile=matched rate=1500 workload=record-offchain size=0",
+  "platform": "fabric-2.5.16",
+  "workload": "record-offchain",
+  "recordSizeBytes": null,
+  "durationS": 60,
+  "workers": 8,
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 101.69562646484376,
+    "wallElapsedS": 101.696,
+    "driftPct": 0.00036730700152491944
+  },
+  "startedAt": "2026-10-20T20:15:06.326Z",
+  "counts": {
+    "planned": 90000,
+    "submitted": 90000,
+    "rpcRejected": 38435,
+    "included": 51565,
+    "finalized": 51565,
+    "dispatchSucceeded": 51565,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 0
+  },
+  "rpcErrors": {
+    "2 UNKNOWN: too many requests for /gateway.Gateway, exceeding concurrency limit (5000)": 33743,
+    "rpc error: code = Canceled desc = grpc: the client connection is closing": 2787,
+    "rpc error: code = Unknown desc = too many requests for /protos.Endorser, exceeding concurrency limit (2500)": 1783,
+    "9 FAILED_PRECONDITION: failed to select a set of endorsers that satisfy the endorsement policy due to unavailability of ": 122
+  },
+  "invalidCodes": {},
+  "offeredRateTps": 1500,
+  "achievedSubmitRateTps": 1495.7331558167275,
+  "throughput": {
+    "steady": {
+      "successfulTxs": 50788,
+      "blocks": 94,
+      "spanS": 90.94655932617188,
+      "tps": 558.4378383997275
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 51565,
+      "mean": 52.38930697259274,
+      "sd": 13.078810630353436,
+      "min": 9.4746005859375,
+      "p50": 54.00231225585937,
+      "p95": 73.19411694335938,
+      "p99": 82.12570263671876,
+      "max": 92.70671435546875
+    },
+    "finality": {
+      "n": 51565,
+      "mean": 52.38930697259274,
+      "sd": 13.078810630353436,
+      "min": 9.4746005859375,
+      "p50": 54.00231225585937,
+      "p95": 73.19411694335938,
+      "p99": 82.12570263671876,
+      "max": 92.70671435546875
+    },
+    "endorse": {
+      "n": 51565,
+      "mean": 24.81140173552685,
+      "sd": 12.061328932731673,
+      "min": 0.21218310546875,
+      "p50": 24.06096923828125,
+      "p95": 46.16640966796875,
+      "p99": 67.45354931640625,
+      "max": 82.08269311523438
+    },
+    "order": {
+      "n": 51565,
+      "mean": 16.4183040425266,
+      "sd": 5.390406412867993,
+      "min": 0.05558056640625,
+      "p50": 17.1222275390625,
+      "p95": 24.344799560546875,
+      "p99": 25.4222509765625,
+      "max": 43.0779267578125
+    },
+    "commitWait": {
+      "n": 51565,
+      "mean": 11.159601194539574,
+      "sd": 6.153023513113562,
+      "min": 0.786813232421875,
+      "p50": 10.199090576171875,
+      "p95": 22.74788525390625,
+      "p99": 24.9781455078125,
+      "max": 44.182609375
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 96,
+    "extrinsics": {
+      "n": 96,
+      "mean": 590.4166666666666,
+      "sd": 248.5227794988311,
+      "min": 1,
+      "p50": 759,
+      "p95": 759,
+      "p99": 760,
+      "max": 760
+    },
+    "sizeBytes": {
+      "n": 96,
+      "mean": 3265011.3958333335,
+      "sd": 1373889.8323182706,
+      "min": 6588,
+      "p50": 4196695,
+      "p95": 4197180,
+      "p99": 4202078,
+      "max": 4202194
+    }
+  },
+  "blockIntervalS": {
+    "n": 95,
+    "mean": 0.9574648309004934,
+    "sd": 0.9215135100101126,
+    "min": 0.002186279296875,
+    "p50": 0.711635986328125,
+    "p95": 2.95132470703125,
+    "p99": 3.36596728515625,
+    "max": 3.928432373046875
+  },
+  "txBytes": {
+    "n": 90000,
+    "mean": 1428.6884777777777,
+    "sd": 0.511024163391535,
+    "min": 1423,
+    "p50": 1429,
+    "p95": 1429,
+    "p99": 1429,
+    "max": 1429
+  }
+}

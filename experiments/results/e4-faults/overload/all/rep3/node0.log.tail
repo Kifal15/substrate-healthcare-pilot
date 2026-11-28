@@ -1,0 +1,220 @@
+2026-10-19 23:52:56 Substrate Node    
+2026-10-19 23:52:56 ✌️  version 0.1.0-f7ec5a9545f    
+2026-10-19 23:52:56 ❤️  by Parity Technologies <admin@parity.io>, 2017-2026    
+2026-10-19 23:52:56 📋 Chain specification: Healthchain local-3    
+2026-10-19 23:52:56 🏷  Node name: node0    
+2026-10-19 23:52:56 👤 Role: AUTHORITY    
+2026-10-19 23:52:56 💾 Database: RocksDb at /home/kifal/runs/e4-net/node0/chains/local_3/db/full    
+2026-10-19 23:52:59 🔨 Initializing Genesis block/state (state: 0xc2e1…94b7, header-hash: 0x061d…a841)    
+2026-10-19 23:52:59  creating SingleState txpool Limit { count: 50000, total_bytes: 1073741824 }/Limit { count: 5000, total_bytes: 107374182 }.    
+2026-10-19 23:52:59 👴 Loading GRANDPA authority set from genesis on what appears to be first startup.    
+2026-10-19 23:52:59 Using default protocol ID "sup" because none is configured in the chain specs    
+2026-10-19 23:52:59 🏷  Local node identity is: 12D3KooWEyoppNCUx8Yx66oV9fJnriXwCcXwDDUA2kj6vnc6iDEp    
+2026-10-19 23:52:59 Running libp2p network backend    
+2026-10-19 23:52:59 local_peer_id=12D3KooWEyoppNCUx8Yx66oV9fJnriXwCcXwDDUA2kj6vnc6iDEp
+2026-10-19 23:52:59 discovered peer on address peer=12D3KooW9ukNVyvjPCBMpfNxCvfvqDmoWLWSf17khN8tZtW6DptQ address=/ip4/10.255.255.254/tcp/30334/p2p/12D3KooW9ukNVyvjPCBMpfNxCvfvqDmoWLWSf17khN8tZtW6DptQ
+2026-10-19 23:52:59 discovered peer on address peer=12D3KooW9ukNVyvjPCBMpfNxCvfvqDmoWLWSf17khN8tZtW6DptQ address=/ip4/172.26.136.123/tcp/30334/p2p/12D3KooW9ukNVyvjPCBMpfNxCvfvqDmoWLWSf17khN8tZtW6DptQ
+2026-10-19 23:52:59 discovered peer on address peer=12D3KooWBiCs5Pj8KNGC4RiT5B6KRBBWbbfdagMtTZfDbYsu64iw address=/ip4/172.26.136.123/tcp/30335/p2p/12D3KooWBiCs5Pj8KNGC4RiT5B6KRBBWbbfdagMtTZfDbYsu64iw
+2026-10-19 23:52:59 discovered peer on address peer=12D3KooWBiCs5Pj8KNGC4RiT5B6KRBBWbbfdagMtTZfDbYsu64iw address=/ip4/10.255.255.254/tcp/30335/p2p/12D3KooWBiCs5Pj8KNGC4RiT5B6KRBBWbbfdagMtTZfDbYsu64iw
+2026-10-19 23:52:59 💻 Operating system: linux    
+2026-10-19 23:52:59 💻 CPU architecture: x86_64    
+2026-10-19 23:52:59 💻 Target environment: gnu    
+2026-10-19 23:52:59 💻 CPU: Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz    
+2026-10-19 23:52:59 💻 CPU cores: 10    
+2026-10-19 23:52:59 💻 Memory: 23985MB    
+2026-10-19 23:52:59 💻 Kernel: 6.18.54.1-microsoft-standard-WSL2    
+2026-10-19 23:52:59 💻 Linux distribution: Ubuntu 24.04.5 LTS    
+2026-10-19 23:52:59 💻 Virtual machine: yes    
+2026-10-19 23:52:59 📦 Highest known block at #0    
+2026-10-19 23:52:59 〽️ Prometheus exporter started at 127.0.0.1:9615    
+2026-10-19 23:52:59 Running JSON-RPC server: addr=127.0.0.1:9944,[::1]:9944    
+2026-10-19 23:53:04 💤 Idle (2 peers), best: #0 (0x061d…a841), finalized #0 (0x061d…a841), ⬇ 2.9kiB/s ⬆ 2.9kiB/s    
+2026-10-19 23:53:06 🙌 Starting consensus session on top of parent 0x061dcd08e0d25359a2b94bfd0ff08face8fff2ebfb6d16c41c9f27a062fda841 (#0)    
+2026-10-19 23:53:06 🎁 Prepared block for proposing at 1 (2 ms) hash: 0xa787570cc3370ae4eec639e065cac79d51ed69d6e72dd8ec5f3a06f4a2e47852; parent_hash: 0x061d…a841; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:53:06 🔖 Pre-sealed block for proposal at 1. Hash now 0x3fb0b282e22d681e1d8ab3ca24759f24501d10023733d201df4f8475b145e793, previously 0xa787570cc3370ae4eec639e065cac79d51ed69d6e72dd8ec5f3a06f4a2e47852.    
+2026-10-19 23:53:06 🏆 Imported #1 (0x061d…a841 → 0x3fb0…e793)    
+2026-10-19 23:53:09 💤 Idle (2 peers), best: #1 (0x3fb0…e793), finalized #0 (0x061d…a841), ⬇ 1.6kiB/s ⬆ 1.7kiB/s    
+2026-10-19 23:53:12 🏆 Imported #2 (0x3fb0…e793 → 0xd86a…f829)    
+2026-10-19 23:53:14 💤 Idle (2 peers), best: #2 (0xd86a…f829), finalized #0 (0x061d…a841), ⬇ 1.8kiB/s ⬆ 1.8kiB/s    
+2026-10-19 23:53:18 🏆 Imported #3 (0xd86a…f829 → 0x40a8…d4de)    
+2026-10-19 23:53:19 💤 Idle (2 peers), best: #3 (0x40a8…d4de), finalized #0 (0x061d…a841), ⬇ 1.4kiB/s ⬆ 1.3kiB/s    
+2026-10-19 23:53:24 🙌 Starting consensus session on top of parent 0x40a8f70fe2a704e8c35660e6d7157bb2900021c53937b61a95a2569e08b1d4de (#3)    
+2026-10-19 23:53:24 🎁 Prepared block for proposing at 4 (2 ms) hash: 0x6a61f1dd503128e89650695c6242d7f6101a747bfd9d4bcc13b5c53cf97ff40e; parent_hash: 0x40a8…d4de; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:53:24 🔖 Pre-sealed block for proposal at 4. Hash now 0x90bc28635f18a78b95e952ef58456a56a78e8079ec836ddfcab769b7e0099dd1, previously 0x6a61f1dd503128e89650695c6242d7f6101a747bfd9d4bcc13b5c53cf97ff40e.    
+2026-10-19 23:53:24 🏆 Imported #4 (0x40a8…d4de → 0x90bc…9dd1)    
+2026-10-19 23:53:24 💤 Idle (2 peers), best: #4 (0x90bc…9dd1), finalized #1 (0x3fb0…e793), ⬇ 1.5kiB/s ⬆ 1.8kiB/s    
+2026-10-19 23:53:29 💤 Idle (2 peers), best: #4 (0x90bc…9dd1), finalized #2 (0xd86a…f829), ⬇ 1.5kiB/s ⬆ 1.4kiB/s    
+2026-10-19 23:53:30 🏆 Imported #5 (0x90bc…9dd1 → 0x4d03…6e63)    
+2026-10-19 23:53:34 💤 Idle (2 peers), best: #5 (0x4d03…6e63), finalized #3 (0x40a8…d4de), ⬇ 2.0kiB/s ⬆ 1.8kiB/s    
+2026-10-19 23:53:36 🏆 Imported #6 (0x4d03…6e63 → 0xb262…05f9)    
+2026-10-19 23:53:39 💤 Idle (2 peers), best: #6 (0xb262…05f9), finalized #4 (0x90bc…9dd1), ⬇ 1.6kiB/s ⬆ 1.4kiB/s    
+2026-10-19 23:53:42 🙌 Starting consensus session on top of parent 0xb2622a71c9de4eb645f70c912649599e660f4440294daeec39935d64153f05f9 (#6)    
+2026-10-19 23:53:42 🎁 Prepared block for proposing at 7 (1 ms) hash: 0x4f9bbeddafd58aead8a5b8f76d9c4dd83ceb1150ffedabe57c976bd192344b07; parent_hash: 0xb262…05f9; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:53:42 🔖 Pre-sealed block for proposal at 7. Hash now 0x502a8c2f85ab6171437ec3757d2cec2ebb04978fd993646177400234e986a87c, previously 0x4f9bbeddafd58aead8a5b8f76d9c4dd83ceb1150ffedabe57c976bd192344b07.    
+2026-10-19 23:53:42 🏆 Imported #7 (0xb262…05f9 → 0x502a…a87c)    
+2026-10-19 23:53:44 💤 Idle (2 peers), best: #7 (0x502a…a87c), finalized #5 (0x4d03…6e63), ⬇ 1.7kiB/s ⬆ 1.8kiB/s    
+2026-10-19 23:53:48 🏆 Imported #8 (0x502a…a87c → 0xc49c…726c)    
+2026-10-19 23:53:49 💤 Idle (2 peers), best: #8 (0xc49c…726c), finalized #5 (0x4d03…6e63), ⬇ 3.3kiB/s ⬆ 6.6kiB/s    
+2026-10-19 23:53:54 🏆 Imported #9 (0xc49c…726c → 0xb298…1a96)    
+2026-10-19 23:53:54 💤 Idle (2 peers), best: #9 (0xb298…1a96), finalized #6 (0xb262…05f9), ⬇ 5.1kiB/s ⬆ 7.2kiB/s    
+2026-10-19 23:53:59 💤 Idle (2 peers), best: #9 (0xb298…1a96), finalized #7 (0x502a…a87c), ⬇ 1.3kiB/s ⬆ 3.0kiB/s    
+2026-10-19 23:54:00 🙌 Starting consensus session on top of parent 0xb298226b57175f65bac10483564d3f6dd0af61205c57686dee30f6031c3a1a96 (#9)    
+2026-10-19 23:54:00 🎁 Prepared block for proposing at 10 (23 ms) hash: 0x9ec791571c42ecdd3d93c3b2d1333ea21236bd5eed56d91467edf0a69203ad2c; parent_hash: 0xb298…1a96; end: NoMoreTransactions; extrinsics_count: 29    
+2026-10-19 23:54:00 🔖 Pre-sealed block for proposal at 10. Hash now 0x9c7e23aec567f83bab70c9d83e1e8a6498a1712c19678994cff818c53551d17b, previously 0x9ec791571c42ecdd3d93c3b2d1333ea21236bd5eed56d91467edf0a69203ad2c.    
+2026-10-19 23:54:00 🏆 Imported #10 (0xb298…1a96 → 0x9c7e…d17b)    
+2026-10-19 23:54:04 💤 Idle (2 peers), best: #10 (0x9c7e…d17b), finalized #8 (0xc49c…726c), ⬇ 1.9kiB/s ⬆ 6.9kiB/s    
+2026-10-19 23:54:06 🏆 Imported #11 (0x9c7e…d17b → 0x3790…cf4e)    
+2026-10-19 23:54:09 💤 Idle (2 peers), best: #11 (0x3790…cf4e), finalized #9 (0xb298…1a96), ⬇ 3.9kiB/s ⬆ 6.3kiB/s    
+2026-10-19 23:54:12 🏆 Imported #12 (0x3790…cf4e → 0x2355…e84c)    
+2026-10-19 23:54:14 💤 Idle (2 peers), best: #12 (0x2355…e84c), finalized #10 (0x9c7e…d17b), ⬇ 4.5kiB/s ⬆ 4.8kiB/s    
+2026-10-19 23:54:18 🙌 Starting consensus session on top of parent 0x23558f88b2a588ada2fb413e6c1e8b279258a0625c32aa8c86c428934855e84c (#12)    
+2026-10-19 23:54:18 🎁 Prepared block for proposing at 13 (6 ms) hash: 0x8a4ec1b6d067af40806abeab7670dc266f843dc93bc57832a891a4a8ce691f23; parent_hash: 0x2355…e84c; end: NoMoreTransactions; extrinsics_count: 9    
+2026-10-19 23:54:18 🔖 Pre-sealed block for proposal at 13. Hash now 0x83571b23be6606162115d0b923443b72f988b65f3a5c973c02f85755551106c4, previously 0x8a4ec1b6d067af40806abeab7670dc266f843dc93bc57832a891a4a8ce691f23.    
+2026-10-19 23:54:18 🏆 Imported #13 (0x2355…e84c → 0x8357…06c4)    
+2026-10-19 23:54:19 💤 Idle (2 peers), best: #13 (0x8357…06c4), finalized #10 (0x9c7e…d17b), ⬇ 1.3kiB/s ⬆ 1.9kiB/s    
+2026-10-19 23:54:24 🏆 Imported #14 (0x8357…06c4 → 0xd6d6…08c4)    
+2026-10-19 23:54:24 💤 Idle (2 peers), best: #14 (0xd6d6…08c4), finalized #11 (0x3790…cf4e), ⬇ 1.6kiB/s ⬆ 1.4kiB/s    
+2026-10-19 23:54:29 💤 Idle (2 peers), best: #14 (0xd6d6…08c4), finalized #12 (0x2355…e84c), ⬇ 1.5kiB/s ⬆ 1.7kiB/s    
+2026-10-19 23:54:30 🏆 Imported #15 (0xd6d6…08c4 → 0x312f…b2cb)    
+2026-10-19 23:54:34 💤 Idle (2 peers), best: #15 (0x312f…b2cb), finalized #13 (0x8357…06c4), ⬇ 1.4kiB/s ⬆ 1.5kiB/s    
+2026-10-19 23:54:36 🙌 Starting consensus session on top of parent 0x312fe3ad3943445f0450cdbf8acd5c54db4864631b61463eee105b445dedb2cb (#15)    
+2026-10-19 23:54:36 🎁 Prepared block for proposing at 16 (2 ms) hash: 0x0e5be8b3d3584b01b3a93473f63085029b806b466a032c25189af2c5ad6e6e00; parent_hash: 0x312f…b2cb; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:54:36 🔖 Pre-sealed block for proposal at 16. Hash now 0x5136263c8d1c151941e7994ae02b932b3ce23f48c4fb9e9523f8e027ba226aaf, previously 0x0e5be8b3d3584b01b3a93473f63085029b806b466a032c25189af2c5ad6e6e00.    
+2026-10-19 23:54:36 🏆 Imported #16 (0x312f…b2cb → 0x5136…6aaf)    
+2026-10-19 23:54:39 💤 Idle (2 peers), best: #16 (0x5136…6aaf), finalized #14 (0xd6d6…08c4), ⬇ 1.7kiB/s ⬆ 1.8kiB/s    
+2026-10-19 23:54:42 🏆 Imported #17 (0x5136…6aaf → 0x87af…68f4)    
+2026-10-19 23:54:44 💤 Idle (2 peers), best: #17 (0x87af…68f4), finalized #15 (0x312f…b2cb), ⬇ 1.6kiB/s ⬆ 1.4kiB/s    
+2026-10-19 23:54:48 🏆 Imported #18 (0x87af…68f4 → 0xda42…2b4e)    
+2026-10-19 23:54:49 💤 Idle (2 peers), best: #18 (0xda42…2b4e), finalized #16 (0x5136…6aaf), ⬇ 1.8kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:54:54 🙌 Starting consensus session on top of parent 0xda42730a00d31ebc21a667bd18fe1b45a70a7092b650aa0c3deeb55934802b4e (#18)    
+2026-10-19 23:54:54 🎁 Prepared block for proposing at 19 (2 ms) hash: 0x303622e83d091760483bf770f50900f618f97fa1c80d18357e9eb59cbc50f1cd; parent_hash: 0xda42…2b4e; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:54:54 🔖 Pre-sealed block for proposal at 19. Hash now 0xa395103905fcc98ed9b36352946860bbc8321f675f92fc273891dda42ad961bb, previously 0x303622e83d091760483bf770f50900f618f97fa1c80d18357e9eb59cbc50f1cd.    
+2026-10-19 23:54:54 🏆 Imported #19 (0xda42…2b4e → 0xa395…61bb)    
+2026-10-19 23:54:54 💤 Idle (2 peers), best: #19 (0xa395…61bb), finalized #16 (0x5136…6aaf), ⬇ 1.3kiB/s ⬆ 1.5kiB/s    
+2026-10-19 23:54:59 💤 Idle (2 peers), best: #19 (0xa395…61bb), finalized #17 (0x87af…68f4), ⬇ 1.7kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:55:00 🏆 Imported #20 (0xa395…61bb → 0xccb7…ff6c)    
+2026-10-19 23:55:04 💤 Idle (2 peers), best: #20 (0xccb7…ff6c), finalized #18 (0xda42…2b4e), ⬇ 1.6kiB/s ⬆ 1.7kiB/s    
+2026-10-19 23:55:06 🏆 Imported #21 (0xccb7…ff6c → 0x85ca…4942)    
+2026-10-19 23:55:09 💤 Idle (2 peers), best: #21 (0x85ca…4942), finalized #19 (0xa395…61bb), ⬇ 1.8kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:55:12 🙌 Starting consensus session on top of parent 0x85cab96ea9dfe32f1d1ac47cd96ecd7eb944b5078e4c4f82117059ab09bb4942 (#21)    
+2026-10-19 23:55:12 🎁 Prepared block for proposing at 22 (2 ms) hash: 0x425c92e9ff9bc1c450d7eec78c3ed802fff3064ba2aae1ec36eb61f20c33d20a; parent_hash: 0x85ca…4942; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:55:12 🔖 Pre-sealed block for proposal at 22. Hash now 0xfdd3562a3b1bfb892ebd5d229351f9c97c764ce0501088c14ecf4245091872bf, previously 0x425c92e9ff9bc1c450d7eec78c3ed802fff3064ba2aae1ec36eb61f20c33d20a.    
+2026-10-19 23:55:12 🏆 Imported #22 (0x85ca…4942 → 0xfdd3…72bf)    
+2026-10-19 23:55:14 💤 Idle (2 peers), best: #22 (0xfdd3…72bf), finalized #20 (0xccb7…ff6c), ⬇ 1.5kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:55:18 🏆 Imported #23 (0xfdd3…72bf → 0x3b63…c1eb)    
+2026-10-19 23:55:19 💤 Idle (2 peers), best: #23 (0x3b63…c1eb), finalized #20 (0xccb7…ff6c), ⬇ 1.6kiB/s ⬆ 1.5kiB/s    
+2026-10-19 23:55:24 🏆 Imported #24 (0x3b63…c1eb → 0x4942…fc0c)    
+2026-10-19 23:55:24 💤 Idle (2 peers), best: #24 (0x4942…fc0c), finalized #21 (0x85ca…4942), ⬇ 1.6kiB/s ⬆ 1.4kiB/s    
+2026-10-19 23:55:29 💤 Idle (2 peers), best: #24 (0x4942…fc0c), finalized #22 (0xfdd3…72bf), ⬇ 1.5kiB/s ⬆ 1.7kiB/s    
+2026-10-19 23:55:30 🙌 Starting consensus session on top of parent 0x49424725e7956f85df892b4ace69d8f4e78bfbff53e94487ecb10555f9a8fc0c (#24)    
+2026-10-19 23:55:30 🎁 Prepared block for proposing at 25 (2 ms) hash: 0x1c28d9cac0dd0e1d330b5f569398ab6f379b46cd86dde17a601675234a901212; parent_hash: 0x4942…fc0c; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:55:30 🔖 Pre-sealed block for proposal at 25. Hash now 0x220c93061b4b5cf8bfbec18aec8c4769a0b6542c59ef51248f55283f1cd53de3, previously 0x1c28d9cac0dd0e1d330b5f569398ab6f379b46cd86dde17a601675234a901212.    
+2026-10-19 23:55:30 🏆 Imported #25 (0x4942…fc0c → 0x220c…3de3)    
+2026-10-19 23:55:34 💤 Idle (2 peers), best: #25 (0x220c…3de3), finalized #23 (0x3b63…c1eb), ⬇ 1.5kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:55:36 🏆 Imported #26 (0x220c…3de3 → 0x106a…e206)    
+2026-10-19 23:55:39 💤 Idle (2 peers), best: #26 (0x106a…e206), finalized #24 (0x4942…fc0c), ⬇ 1.8kiB/s ⬆ 1.6kiB/s    
+2026-10-19 23:55:42 🏆 Imported #27 (0x106a…e206 → 0x4d72…fa19)    
+2026-10-19 23:55:44 💤 Idle (2 peers), best: #27 (0x4d72…fa19), finalized #25 (0x220c…3de3), ⬇ 1.6kiB/s ⬆ 1.5kiB/s    
+2026-10-19 23:55:48 🙌 Starting consensus session on top of parent 0x4d72ec6a3eb519f3a99748e0091fd28fc48e5a50705cd27a30f0f3c1683dfa19 (#27)    
+2026-10-19 23:55:48 🎁 Prepared block for proposing at 28 (1 ms) hash: 0x7dd9ad7f494799573a13fb1f549369abf77dcd79227abfa0bd85ada34f7eead1; parent_hash: 0x4d72…fa19; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:55:48 🔖 Pre-sealed block for proposal at 28. Hash now 0x78a0e6dfb90ca778404f9d064ad48e27f3511bc5d2d661cc4a608a3cff6cac1d, previously 0x7dd9ad7f494799573a13fb1f549369abf77dcd79227abfa0bd85ada34f7eead1.    
+2026-10-19 23:55:48 🏆 Imported #28 (0x4d72…fa19 → 0x78a0…ac1d)    
+2026-10-19 23:55:49 💤 Idle (2 peers), best: #28 (0x78a0…ac1d), finalized #25 (0x220c…3de3), ⬇ 17.6kiB/s ⬆ 17.8kiB/s    
+2026-10-19 23:55:54 💤 Idle (2 peers), best: #28 (0x78a0…ac1d), finalized #26 (0x106a…e206), ⬇ 123.3kiB/s ⬆ 123.0kiB/s    
+2026-10-19 23:55:55 🏆 Imported #29 (0x78a0…ac1d → 0xbaa0…9f7e)    
+2026-10-19 23:55:59 💤 Idle (2 peers), best: #29 (0xbaa0…9f7e), finalized #27 (0x4d72…fa19), ⬇ 185.1kiB/s ⬆ 115.8kiB/s    
+2026-10-19 23:56:01 🏆 Imported #30 (0xbaa0…9f7e → 0xe0b5…595d)    
+2026-10-19 23:56:04 💤 Idle (2 peers), best: #30 (0xe0b5…595d), finalized #28 (0x78a0…ac1d), ⬇ 174.1kiB/s ⬆ 105.6kiB/s    
+2026-10-19 23:56:06 🙌 Starting consensus session on top of parent 0xe0b58342a1a4ed4893b2db294cbf5581b1fd5aa90dc31d4ee60e423507dc595d (#30)    
+2026-10-19 23:56:06 🎁 Prepared block for proposing at 31 (731 ms) hash: 0x5b3a1e3c1625730e52036bb810de2e415137f6ab17fdf704d2cd832a9ddd6a7d; parent_hash: 0xe0b5…595d; end: NoMoreTransactions; extrinsics_count: 1399    
+2026-10-19 23:56:06 🔖 Pre-sealed block for proposal at 31. Hash now 0x1b90fc6dc460a57434c6daf79481720dd69f59173d77e91a121acd9b8c67602e, previously 0x5b3a1e3c1625730e52036bb810de2e415137f6ab17fdf704d2cd832a9ddd6a7d.    
+2026-10-19 23:56:06 🏆 Imported #31 (0xe0b5…595d → 0x1b90…602e)    
+2026-10-19 23:56:09 💤 Idle (2 peers), best: #31 (0x1b90…602e), finalized #29 (0xbaa0…9f7e), ⬇ 91.8kiB/s ⬆ 204.5kiB/s    
+2026-10-19 23:56:13 🏆 Imported #32 (0x1b90…602e → 0x22f8…9acc)    
+2026-10-19 23:56:14 💤 Idle (2 peers), best: #32 (0x22f8…9acc), finalized #29 (0xbaa0…9f7e), ⬇ 180.4kiB/s ⬆ 117.1kiB/s    
+2026-10-19 23:56:19 💤 Idle (2 peers), best: #32 (0x22f8…9acc), finalized #30 (0xe0b5…595d), ⬇ 158.2kiB/s ⬆ 100.3kiB/s    
+2026-10-19 23:56:19 🏆 Imported #33 (0x22f8…9acc → 0x527d…1f55)    
+2026-10-19 23:56:24 🙌 Starting consensus session on top of parent 0x527d65d32064826d67a6fae9dcc6f4cb4aeae22f1f575ef60fc54a6aaec21f55 (#33)    
+2026-10-19 23:56:24 💤 Idle (2 peers), best: #33 (0x527d…1f55), finalized #31 (0x1b90…602e), ⬇ 96.9kiB/s ⬆ 82.4kiB/s    
+2026-10-19 23:56:24 🎁 Prepared block for proposing at 34 (730 ms) hash: 0xbfee4ba2e835d157e3c42c877b31298b3e292074d249a9671d161bdda6c918e5; parent_hash: 0x527d…1f55; end: NoMoreTransactions; extrinsics_count: 1399    
+2026-10-19 23:56:24 🔖 Pre-sealed block for proposal at 34. Hash now 0x7f50882875bfdac2a4450836a9a94d4bc634d75f2325403010e4b6d2e7234567, previously 0xbfee4ba2e835d157e3c42c877b31298b3e292074d249a9671d161bdda6c918e5.    
+2026-10-19 23:56:24 🏆 Imported #34 (0x527d…1f55 → 0x7f50…4567)    
+2026-10-19 23:56:29 💤 Idle (2 peers), best: #34 (0x7f50…4567), finalized #32 (0x22f8…9acc), ⬇ 50.5kiB/s ⬆ 186.0kiB/s    
+2026-10-19 23:56:31 🏆 Imported #35 (0x7f50…4567 → 0x3773…96ef)    
+2026-10-19 23:56:34 💤 Idle (2 peers), best: #35 (0x3773…96ef), finalized #33 (0x527d…1f55), ⬇ 106.2kiB/s ⬆ 39.4kiB/s    
+2026-10-19 23:56:37 🏆 Imported #36 (0x3773…96ef → 0xdf6d…2873)    
+2026-10-19 23:56:39 💤 Idle (2 peers), best: #36 (0xdf6d…2873), finalized #34 (0x7f50…4567), ⬇ 92.6kiB/s ⬆ 25.9kiB/s    
+2026-10-19 23:56:42 🙌 Starting consensus session on top of parent 0xdf6d63870c052670b4cc938f1a22d25485172facf5110d10d32ccc675bc52873 (#36)    
+2026-10-19 23:56:42 🎁 Prepared block for proposing at 37 (772 ms) hash: 0x758d352c1201d40bc56cf5cb9a760cbd259d627d8bd918d50ad19c689e0e693d; parent_hash: 0xdf6d…2873; end: NoMoreTransactions; extrinsics_count: 1399    
+2026-10-19 23:56:42 🔖 Pre-sealed block for proposal at 37. Hash now 0x412081fa9043bb1030450e3a027aa75acdf42c0eb2ab2bdc1ffda8470ecd83c5, previously 0x758d352c1201d40bc56cf5cb9a760cbd259d627d8bd918d50ad19c689e0e693d.    
+2026-10-19 23:56:42 🏆 Imported #37 (0xdf6d…2873 → 0x4120…83c5)    
+2026-10-19 23:56:44 💤 Idle (2 peers), best: #37 (0x4120…83c5), finalized #35 (0x3773…96ef), ⬇ 51.2kiB/s ⬆ 159.9kiB/s    
+2026-10-19 23:56:49 💤 Idle (2 peers), best: #37 (0x4120…83c5), finalized #35 (0x3773…96ef), ⬇ 96.4kiB/s ⬆ 35.2kiB/s    
+2026-10-19 23:56:49 🏆 Imported #38 (0x4120…83c5 → 0xf63c…34a4)    
+2026-10-19 23:56:54 💤 Idle (2 peers), best: #38 (0xf63c…34a4), finalized #36 (0xdf6d…2873), ⬇ 19.3kiB/s ⬆ 9.9kiB/s    
+2026-10-19 23:56:55 🏆 Imported #39 (0xf63c…34a4 → 0xa6d1…33fb)    
+2026-10-19 23:56:59 💤 Idle (2 peers), best: #39 (0xa6d1…33fb), finalized #37 (0x4120…83c5), ⬇ 96.0kiB/s ⬆ 27.1kiB/s    
+2026-10-19 23:57:00 🙌 Starting consensus session on top of parent 0xa6d1be00238592367989e7763f7c3c0b7478aaa3ff9899472b4fbff0cce633fb (#39)    
+2026-10-19 23:57:00 🎁 Prepared block for proposing at 40 (741 ms) hash: 0x5e888d5e2d7fa9765b7a6e849f7ccebcb157accf9f5a8f8f8661f8a6b1d57120; parent_hash: 0xa6d1…33fb; end: NoMoreTransactions; extrinsics_count: 1399    
+2026-10-19 23:57:00 🔖 Pre-sealed block for proposal at 40. Hash now 0x6b56ab39990b7c55c7bdb630c84e23a30066af4ce3469c0939c70895d4d569cd, previously 0x5e888d5e2d7fa9765b7a6e849f7ccebcb157accf9f5a8f8f8661f8a6b1d57120.    
+2026-10-19 23:57:00 🏆 Imported #40 (0xa6d1…33fb → 0x6b56…69cd)    
+2026-10-19 23:57:04 💤 Idle (2 peers), best: #40 (0x6b56…69cd), finalized #38 (0xf63c…34a4), ⬇ 19.4kiB/s ⬆ 161.7kiB/s    
+2026-10-19 23:57:07 🏆 Imported #41 (0x6b56…69cd → 0x272f…7dcc)    
+2026-10-19 23:57:09 💤 Idle (2 peers), best: #41 (0x272f…7dcc), finalized #39 (0xa6d1…33fb), ⬇ 87.1kiB/s ⬆ 27.3kiB/s    
+2026-10-19 23:57:12 🏆 Imported #42 (0x272f…7dcc → 0xab8b…1655)    
+2026-10-19 23:57:14 💤 Idle (2 peers), best: #42 (0xab8b…1655), finalized #40 (0x6b56…69cd), ⬇ 64.7kiB/s ⬆ 10.4kiB/s    
+2026-10-19 23:57:18 🙌 Starting consensus session on top of parent 0xab8b6dea96ed626a0384012f3481e24c01991eb4555b2e7508eda46ae9da1655 (#42)    
+2026-10-19 23:57:18 🎁 Prepared block for proposing at 43 (313 ms) hash: 0xe4b6800ca886f6f7b5a0fcefc80c275a708d2bb13800be255e0c156cdc2adf55; parent_hash: 0xab8b…1655; end: NoMoreTransactions; extrinsics_count: 550    
+2026-10-19 23:57:18 🔖 Pre-sealed block for proposal at 43. Hash now 0x1ca3a5fd4ca842f98593eedc8b70baeeba3ccdf7310657dc833df31da3c197d7, previously 0xe4b6800ca886f6f7b5a0fcefc80c275a708d2bb13800be255e0c156cdc2adf55.    
+2026-10-19 23:57:18 🏆 Imported #43 (0xab8b…1655 → 0x1ca3…97d7)    
+2026-10-19 23:57:19 💤 Idle (2 peers), best: #43 (0x1ca3…97d7), finalized #40 (0x6b56…69cd), ⬇ 26.2kiB/s ⬆ 78.3kiB/s    
+2026-10-19 23:57:24 💤 Idle (2 peers), best: #43 (0x1ca3…97d7), finalized #41 (0x272f…7dcc), ⬇ 33.6kiB/s ⬆ 30.3kiB/s    
+2026-10-19 23:57:24 🏆 Imported #44 (0x1ca3…97d7 → 0x48c8…f583)    
+2026-10-19 23:57:29 💤 Idle (2 peers), best: #44 (0x48c8…f583), finalized #42 (0xab8b…1655), ⬇ 53.1kiB/s ⬆ 30.9kiB/s    
+2026-10-19 23:57:30 🏆 Imported #45 (0x48c8…f583 → 0xdf6d…01b1)    
+2026-10-19 23:57:34 💤 Idle (2 peers), best: #45 (0xdf6d…01b1), finalized #43 (0x1ca3…97d7), ⬇ 38.8kiB/s ⬆ 7.9kiB/s    
+2026-10-19 23:57:36 🙌 Starting consensus session on top of parent 0xdf6d900aed6416970da2f382cec25471504282bce3ab4103f683e0ac1cba01b1 (#45)    
+2026-10-19 23:57:36 🎁 Prepared block for proposing at 46 (232 ms) hash: 0x9abd545d04579579e546a756ffdc03c15588da3ae92715ab64af1ab02e30c9ec; parent_hash: 0xdf6d…01b1; end: NoMoreTransactions; extrinsics_count: 423    
+2026-10-19 23:57:36 🔖 Pre-sealed block for proposal at 46. Hash now 0xa8636fbab7468e301a9b616be150cd28e9224aebc5371fa8ec3262a213af3f29, previously 0x9abd545d04579579e546a756ffdc03c15588da3ae92715ab64af1ab02e30c9ec.    
+2026-10-19 23:57:36 🏆 Imported #46 (0xdf6d…01b1 → 0xa863…3f29)    
+2026-10-19 23:57:39 💤 Idle (2 peers), best: #46 (0xa863…3f29), finalized #44 (0x48c8…f583), ⬇ 19.2kiB/s ⬆ 70.0kiB/s    
+2026-10-19 23:57:42 🏆 Imported #47 (0xa863…3f29 → 0x3e85…c9fe)    
+2026-10-19 23:57:44 💤 Idle (2 peers), best: #47 (0x3e85…c9fe), finalized #44 (0x48c8…f583), ⬇ 47.2kiB/s ⬆ 29.8kiB/s    
+2026-10-19 23:57:48 🏆 Imported #48 (0x3e85…c9fe → 0xa9b9…8a3b)    
+2026-10-19 23:57:49 💤 Idle (2 peers), best: #48 (0xa9b9…8a3b), finalized #45 (0xdf6d…01b1), ⬇ 40.4kiB/s ⬆ 10.3kiB/s    
+2026-10-19 23:57:54 🙌 Starting consensus session on top of parent 0xa9b98373bf9a29dedbbc99b1044cede18092f07c0ccb487dd1287fd7f05c8a3b (#48)    
+2026-10-19 23:57:54 🎁 Prepared block for proposing at 49 (187 ms) hash: 0x26c2bd0ebf2daa556d54aded212c125dd0377a02a299c85cc47341e37534a0e2; parent_hash: 0xa9b9…8a3b; end: NoMoreTransactions; extrinsics_count: 340    
+2026-10-19 23:57:54 🔖 Pre-sealed block for proposal at 49. Hash now 0xbf47e90579e034b00f1bd8740fb87a58dc97958c47412986b67992f1cf107844, previously 0x26c2bd0ebf2daa556d54aded212c125dd0377a02a299c85cc47341e37534a0e2.    
+2026-10-19 23:57:54 🏆 Imported #49 (0xa9b9…8a3b → 0xbf47…7844)    
+2026-10-19 23:57:54 💤 Idle (2 peers), best: #49 (0xbf47…7844), finalized #46 (0xa863…3f29), ⬇ 18.1kiB/s ⬆ 52.4kiB/s    
+2026-10-19 23:57:59 💤 Idle (2 peers), best: #49 (0xbf47…7844), finalized #47 (0x3e85…c9fe), ⬇ 21.8kiB/s ⬆ 23.2kiB/s    
+2026-10-19 23:58:00 🏆 Imported #50 (0xbf47…7844 → 0x9eb3…adc6)    
+2026-10-19 23:58:04 💤 Idle (2 peers), best: #50 (0x9eb3…adc6), finalized #48 (0xa9b9…8a3b), ⬇ 29.6kiB/s ⬆ 14.3kiB/s    
+2026-10-19 23:58:06 🏆 Imported #51 (0x9eb3…adc6 → 0xe767…8f3c)    
+2026-10-19 23:58:09 💤 Idle (2 peers), best: #51 (0xe767…8f3c), finalized #49 (0xbf47…7844), ⬇ 12.8kiB/s ⬆ 6.6kiB/s    
+2026-10-19 23:58:12 🙌 Starting consensus session on top of parent 0xe767f5866dfd7d96ca885fad597fb9af56ff79213015230eacd6c20335f98f3c (#51)    
+2026-10-19 23:58:12 🎁 Prepared block for proposing at 52 (84 ms) hash: 0x2725e0c04adbdda64a7a384a7c65eafbe73689b60fddd194f2cdb42984d87f8f; parent_hash: 0xe767…8f3c; end: NoMoreTransactions; extrinsics_count: 161    
+2026-10-19 23:58:12 🔖 Pre-sealed block for proposal at 52. Hash now 0xc4d4181e46c51ab09039b54f1a727b69fe02a42cbe232ab3b3e553134846ddc7, previously 0x2725e0c04adbdda64a7a384a7c65eafbe73689b60fddd194f2cdb42984d87f8f.    
+2026-10-19 23:58:12 🏆 Imported #52 (0xe767…8f3c → 0xc4d4…ddc7)    
+2026-10-19 23:58:14 💤 Idle (2 peers), best: #52 (0xc4d4…ddc7), finalized #50 (0x9eb3…adc6), ⬇ 10.6kiB/s ⬆ 25.3kiB/s    
+2026-10-19 23:58:18 🏆 Imported #53 (0xc4d4…ddc7 → 0xd96a…1e94)    
+2026-10-19 23:58:19 💤 Idle (2 peers), best: #53 (0xd96a…1e94), finalized #51 (0xe767…8f3c), ⬇ 16.5kiB/s ⬆ 9.3kiB/s    
+2026-10-19 23:58:24 🏆 Imported #54 (0xd96a…1e94 → 0x165a…d7cb)    
+2026-10-19 23:58:24 💤 Idle (2 peers), best: #54 (0x165a…d7cb), finalized #51 (0xe767…8f3c), ⬇ 11.6kiB/s ⬆ 5.2kiB/s    
+2026-10-19 23:58:29 💤 Idle (2 peers), best: #54 (0x165a…d7cb), finalized #52 (0xc4d4…ddc7), ⬇ 9.0kiB/s ⬆ 10.4kiB/s    
+2026-10-19 23:58:30 🙌 Starting consensus session on top of parent 0x165aafe7d48badedb123fd03da3094ae1f1feea7477b3e98b4fc0ef2e19ad7cb (#54)    
+2026-10-19 23:58:30 🎁 Prepared block for proposing at 55 (90 ms) hash: 0x3d8599ecce6fea1ff984b84ef14844e4e23dd51d8ae9e14585175d369dab1fd9; parent_hash: 0x165a…d7cb; end: NoMoreTransactions; extrinsics_count: 145    
+2026-10-19 23:58:30 🔖 Pre-sealed block for proposal at 55. Hash now 0x73950a8e50831e9b845ec4ef19b85cd980aee9bbba767e8121ecf547d77b8d22, previously 0x3d8599ecce6fea1ff984b84ef14844e4e23dd51d8ae9e14585175d369dab1fd9.    
+2026-10-19 23:58:30 🏆 Imported #55 (0x165a…d7cb → 0x7395…8d22)    
+2026-10-19 23:58:34 💤 Idle (2 peers), best: #55 (0x7395…8d22), finalized #53 (0xd96a…1e94), ⬇ 7.0kiB/s ⬆ 20.3kiB/s    
+2026-10-19 23:58:36 🏆 Imported #56 (0x7395…8d22 → 0xcf82…d77d)    
+2026-10-19 23:58:39 💤 Idle (2 peers), best: #56 (0xcf82…d77d), finalized #54 (0x165a…d7cb), ⬇ 7.3kiB/s ⬆ 2.4kiB/s    
+2026-10-19 23:58:42 🏆 Imported #57 (0xcf82…d77d → 0xcd3e…fd9b)    
+2026-10-19 23:58:44 💤 Idle (2 peers), best: #57 (0xcd3e…fd9b), finalized #55 (0x7395…8d22), ⬇ 1.6kiB/s ⬆ 1.7kiB/s    
+2026-10-19 23:58:48 🙌 Starting consensus session on top of parent 0xcd3e22b8e2bb63b6b4425b09906771de1715e7808300125015e642390ad1fd9b (#57)    
+2026-10-19 23:58:48 🎁 Prepared block for proposing at 58 (2 ms) hash: 0x1e4d15c7c9274f7eac7bfbbdebac3653ec376ecc952969931b360dba8c0e9614; parent_hash: 0xcd3e…fd9b; end: NoMoreTransactions; extrinsics_count: 1    
+2026-10-19 23:58:48 🔖 Pre-sealed block for proposal at 58. Hash now 0x4abf30e2b49e7f6828fcf2ff8105cdd8c2fe0357f89e68f2e5c6f1bb78720f4d, previously 0x1e4d15c7c9274f7eac7bfbbdebac3653ec376ecc952969931b360dba8c0e9614.    
+2026-10-19 23:58:48 🏆 Imported #58 (0xcd3e…fd9b → 0x4abf…0f4d)    
+2026-10-19 23:58:49 💤 Idle (2 peers), best: #58 (0x4abf…0f4d), finalized #55 (0x7395…8d22), ⬇ 1.3kiB/s ⬆ 1.5kiB/s    
+2026-10-19 23:58:54 🏆 Imported #59 (0x4abf…0f4d → 0x82df…771d)    
+2026-10-19 23:58:54 💤 Idle (2 peers), best: #59 (0x82df…771d), finalized #56 (0xcf82…d77d), ⬇ 1.8kiB/s ⬆ 1.6kiB/s    

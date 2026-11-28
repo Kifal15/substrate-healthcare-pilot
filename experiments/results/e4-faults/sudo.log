@@ -1,0 +1,30 @@
+2026-10-19T14:16:40.881Z setup: fund and register patient
+2026-10-19T14:17:13.122Z patient stores an on-chain record
+2026-10-19T14:17:31.885Z the patient (not root) tries the same privileged call
+2026-10-19T14:17:36.049Z root removes the ciphertext from state with sudo(system.killStorage)
+{
+  "record": {
+    "id": 0,
+    "ciphertextBytes": 1024,
+    "storedInBlock": 10
+  },
+  "privilege": {
+    "nonRootCallRejectedWith": "sudo.RequireSudo"
+  },
+  "afterKillStorage": {
+    "ciphertextInState": false,
+    "recordMetaInState": true
+  },
+  "history": {
+    "blocksCompared": 11,
+    "allBlockHashesUnchanged": true,
+    "storingBlockStillContainsCiphertext": true
+  },
+  "audit": {
+    "deletionBlock": 14,
+    "deletionExtrinsicFound": true,
+    "signedBy": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signerIsSudoKey": true,
+    "sudidResult": "Ok"
+  }
+}

@@ -1,0 +1,873 @@
+2026-10-18 22:26:25 Using the chain spec instead of the runtime to generate the genesis state is deprecated. Please remove the `--chain`/`--dev`/`--local` argument, point `--runtime` to your runtime blob and set `--genesis-builder=runtime`. This warning may become a hard error any time after December 2024.    
+2026-10-18 22:26:26 Loading WASM from state    
+2026-10-18 22:26:27 [  0 % ] Starting benchmark: pallet_healthcare::register_patient    
+2026-10-18 22:26:27 [  4 % ] Starting benchmark: pallet_healthcare::assign_role    
+2026-10-18 22:26:27 [  9 % ] Starting benchmark: pallet_healthcare::update_profile    
+2026-10-18 22:26:27 [ 14 % ] Starting benchmark: pallet_healthcare::deregister    
+2026-10-18 22:26:27 [ 19 % ] Starting benchmark: pallet_healthcare::schedule_appointment    
+2026-10-18 22:26:27 [ 23 % ] Starting benchmark: pallet_healthcare::approve_appointment    
+2026-10-18 22:26:27 [ 28 % ] Starting benchmark: pallet_healthcare::reject_appointment    
+2026-10-18 22:26:27 [ 33 % ] Starting benchmark: pallet_healthcare::generate_bill    
+2026-10-18 22:26:27 [ 38 % ] Starting benchmark: pallet_healthcare::pay_bill    
+2026-10-18 22:26:27 [ 42 % ] Starting benchmark: pallet_healthcare::claim_insurance    
+2026-10-18 22:26:27 [ 47 % ] Starting benchmark: pallet_healthcare::decide_claim    
+2026-10-18 22:26:27 [ 52 % ] Starting benchmark: pallet_healthcare::register_asset    
+2026-10-18 22:26:27 [ 57 % ] Starting benchmark: pallet_healthcare::update_asset    
+2026-10-18 22:26:27 [ 61 % ] Starting benchmark: pallet_healthcare::remove_asset    
+2026-10-18 22:26:27 [ 66 % ] Starting benchmark: pallet_healthcare::grant_consent    
+2026-10-18 22:26:27 [ 71 % ] Starting benchmark: pallet_healthcare::revoke_consent    
+2026-10-18 22:26:27 [ 76 % ] Starting benchmark: pallet_healthcare::add_record_onchain    
+2026-10-18 22:26:28 [ 80 % ] Starting benchmark: pallet_healthcare::add_record_offchain    
+2026-10-18 22:26:29 [ 85 % ] Starting benchmark: pallet_healthcare::grant_access    
+2026-10-18 22:26:29 [ 90 % ] Starting benchmark: pallet_healthcare::revoke_access    
+2026-10-18 22:26:29 [ 95 % ] Starting benchmark: pallet_healthcare::erase_record    
+2026-10-18 22:26:32 [ 95 % ] Running  benchmark: pallet_healthcare::erase_record(1 args) 49/50 1/1    
+Pallet: "pallet_healthcare", Extrinsic: "register_patient", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:1 w:1)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     32.3
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 6
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     32.3
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 6
+
+Pallet: "pallet_healthcare", Extrinsic: "assign_role", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:0 w:1)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     20.2
+              µs
+
+Reads = 0
+Writes = 1
+Recorded proof Size = 0
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     20.2
+              µs
+
+Reads = 0
+Writes = 1
+Recorded proof Size = 0
+
+Pallet: "pallet_healthcare", Extrinsic: "update_profile", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:1 w:1)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    57.61
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 114
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    57.61
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 114
+
+Pallet: "pallet_healthcare", Extrinsic: "deregister", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:1 w:1)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     32.8
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 110
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     32.8
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 110
+
+Pallet: "pallet_healthcare", Extrinsic: "schedule_appointment", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:2 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextAppointmentId` (r:1 w:1)
+Proof: `Healthcare::NextAppointmentId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Appointments` (r:0 w:1)
+Proof: `Healthcare::Appointments` (`max_values`: None, `max_size`: Some(129), added: 2604, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     43.6
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 238
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     43.6
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 238
+
+Pallet: "pallet_healthcare", Extrinsic: "approve_appointment", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Appointments` (r:1 w:1)
+Proof: `Healthcare::Appointments` (`max_values`: None, `max_size`: Some(129), added: 2604, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     36.1
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     36.1
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Pallet: "pallet_healthcare", Extrinsic: "reject_appointment", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Appointments` (r:1 w:1)
+Proof: `Healthcare::Appointments` (`max_values`: None, `max_size`: Some(129), added: 2604, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     31.3
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     31.3
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Pallet: "pallet_healthcare", Extrinsic: "generate_bill", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:2 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextBillId` (r:1 w:1)
+Proof: `Healthcare::NextBillId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Bills` (r:0 w:1)
+Proof: `Healthcare::Bills` (`max_values`: None, `max_size`: Some(120), added: 2595, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     44.6
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 238
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     44.6
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 238
+
+Pallet: "pallet_healthcare", Extrinsic: "pay_bill", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Bills` (r:1 w:1)
+Proof: `Healthcare::Bills` (`max_values`: None, `max_size`: Some(120), added: 2595, mode: `MaxEncodedLen`)
+Storage: `System::Account` (r:1 w:1)
+Proof: `System::Account` (`max_values`: None, `max_size`: Some(128), added: 2603, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    108.2
+              µs
+
+Reads = 2
+Writes = 2
+Recorded proof Size = 321
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    108.2
+              µs
+
+Reads = 2
+Writes = 2
+Recorded proof Size = 321
+
+Pallet: "pallet_healthcare", Extrinsic: "claim_insurance", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:1 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Bills` (r:1 w:0)
+Proof: `Healthcare::Bills` (`max_values`: None, `max_size`: Some(120), added: 2595, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextClaimId` (r:1 w:1)
+Proof: `Healthcare::NextClaimId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Claims` (r:0 w:1)
+Proof: `Healthcare::Claims` (`max_values`: None, `max_size`: Some(145), added: 2620, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    57.91
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 359
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    57.91
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 359
+
+Pallet: "pallet_healthcare", Extrinsic: "decide_claim", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Claims` (r:1 w:1)
+Proof: `Healthcare::Claims` (`max_values`: None, `max_size`: Some(145), added: 2620, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Bills` (r:1 w:1)
+Proof: `Healthcare::Bills` (`max_values`: None, `max_size`: Some(120), added: 2595, mode: `MaxEncodedLen`)
+Storage: `System::Account` (r:2 w:2)
+Proof: `System::Account` (`max_values`: None, `max_size`: Some(128), added: 2603, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    114.2
+              µs
+
+Reads = 4
+Writes = 4
+Recorded proof Size = 620
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    114.2
+              µs
+
+Reads = 4
+Writes = 4
+Recorded proof Size = 620
+
+Pallet: "pallet_healthcare", Extrinsic: "register_asset", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:1 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextAssetId` (r:1 w:1)
+Proof: `Healthcare::NextAssetId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Assets` (r:0 w:1)
+Proof: `Healthcare::Assets` (`max_values`: None, `max_size`: Some(193), added: 2668, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     39.5
+              µs
+
+Reads = 2
+Writes = 2
+Recorded proof Size = 184
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     39.5
+              µs
+
+Reads = 2
+Writes = 2
+Recorded proof Size = 184
+
+Pallet: "pallet_healthcare", Extrinsic: "update_asset", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Assets` (r:1 w:1)
+Proof: `Healthcare::Assets` (`max_values`: None, `max_size`: Some(193), added: 2668, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     37.9
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     37.9
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 259
+
+Pallet: "pallet_healthcare", Extrinsic: "remove_asset", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Assets` (r:1 w:1)
+Proof: `Healthcare::Assets` (`max_values`: None, `max_size`: Some(193), added: 2668, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     36.1
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 323
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     36.1
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 323
+
+Pallet: "pallet_healthcare", Extrinsic: "grant_consent", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:2 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Consents` (r:0 w:1)
+Proof: `Healthcare::Consents` (`max_values`: None, `max_size`: Some(96), added: 2571, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     40.9
+              µs
+
+Reads = 2
+Writes = 1
+Recorded proof Size = 204
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     40.9
+              µs
+
+Reads = 2
+Writes = 1
+Recorded proof Size = 204
+
+Pallet: "pallet_healthcare", Extrinsic: "revoke_consent", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Consents` (r:1 w:1)
+Proof: `Healthcare::Consents` (`max_values`: None, `max_size`: Some(96), added: 2571, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     37.6
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 161
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     37.6
+              µs
+
+Reads = 1
+Writes = 1
+Recorded proof Size = 161
+
+Pallet: "pallet_healthcare", Extrinsic: "add_record_onchain", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:2 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Consents` (r:1 w:0)
+Proof: `Healthcare::Consents` (`max_values`: None, `max_size`: Some(96), added: 2571, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextRecordId` (r:1 w:1)
+Proof: `Healthcare::NextRecordId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::RecordCiphertext` (r:0 w:1)
+Proof: `Healthcare::RecordCiphertext` (`max_values`: None, `max_size`: Some(65564), added: 68039, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Records` (r:0 w:1)
+Proof: `Healthcare::Records` (`max_values`: None, `max_size`: Some(125), added: 2600, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=     57.8
+    + l    0.001
+              µs
+
+Reads = 4 + (0 * l)
+Writes = 3 + (0 * l)
+Recorded proof Size = 322 + (0 * l)
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Data points distribution:
+    l   mean µs  sigma µs       %
+    1     58.05     1.705    2.9%
+ 1338     62.14     5.376    8.6%
+ 2675     63.09     3.483    5.5%
+ 4013     65.14     4.264    6.5%
+ 5350     65.79     2.373    3.6%
+ 6688     67.86     4.566    6.7%
+ 8025     71.83     6.145    8.5%
+ 9363     71.19     5.046    7.0%
+10700     70.85     2.543    3.5%
+12038     73.23     3.769    5.1%
+13375     76.23     7.048    9.2%
+14712     74.32     2.118    2.8%
+16050     78.38     4.823    6.1%
+17387     77.94     4.294    5.5%
+18725     77.57     2.614    3.3%
+20062     79.99     6.105    7.6%
+21400     80.15     5.774    7.2%
+22737     80.09     1.329    1.6%
+24075     79.97     0.616    0.7%
+25412     85.88     4.311    5.0%
+26749     90.26     13.35   14.7%
+28087     84.81     3.441    4.0%
+29424     89.67     6.592    7.3%
+30762     86.89     2.132    2.4%
+32099     91.77     6.825    7.4%
+33437     96.55     5.502    5.6%
+34774     94.25     1.269    1.3%
+36112     131.7     12.87    9.7%
+37449       115     5.625    4.8%
+38787     123.6     15.03   12.1%
+40124       112     14.45   12.9%
+41461     101.5     6.442    6.3%
+42799       108     11.93   11.0%
+44136     123.2     13.88   11.2%
+45474     125.9     14.06   11.1%
+46811     114.3     10.42    9.1%
+48149     110.5     9.588    8.6%
+49486     131.2     20.05   15.2%
+50824     125.1     13.32   10.6%
+52161     131.6     15.46   11.7%
+53498     131.2     17.04   12.9%
+54836     124.6     10.03    8.0%
+56173     135.2     19.18   14.1%
+57511     125.6      7.81    6.2%
+58848     124.4     8.205    6.5%
+60186     126.6      8.84    6.9%
+61523     141.6      21.1   14.9%
+62861     129.3      6.68    5.1%
+64198     146.7     17.06   11.6%
+65536     136.1     7.658    5.6%
+
+Quality and confidence:
+param     error
+l             0
+
+Model:
+Time ~=    57.34
+    + l    0.001
+              µs
+
+Reads = 4 + (0 * l)
+Writes = 3 + (0 * l)
+Recorded proof Size = 322 + (0 * l)
+
+Pallet: "pallet_healthcare", Extrinsic: "add_record_offchain", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Profiles` (r:2 w:0)
+Proof: `Healthcare::Profiles` (`max_values`: None, `max_size`: Some(81), added: 2556, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Consents` (r:1 w:0)
+Proof: `Healthcare::Consents` (`max_values`: None, `max_size`: Some(96), added: 2571, mode: `MaxEncodedLen`)
+Storage: `Healthcare::NextRecordId` (r:1 w:1)
+Proof: `Healthcare::NextRecordId` (`max_values`: Some(1), `max_size`: Some(8), added: 503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::RecordLocator` (r:0 w:1)
+Proof: `Healthcare::RecordLocator` (`max_values`: None, `max_size`: Some(282), added: 2757, mode: `MaxEncodedLen`)
+Storage: `Healthcare::Records` (r:0 w:1)
+Proof: `Healthcare::Records` (`max_values`: None, `max_size`: Some(125), added: 2600, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    80.09
+    + l        0
+              µs
+
+Reads = 4 + (0 * l)
+Writes = 3 + (0 * l)
+Recorded proof Size = 322 + (0 * l)
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Data points distribution:
+    l   mean µs  sigma µs       %
+    1     58.62     1.908    3.2%
+    6     60.62     3.871    6.3%
+   11     90.33     15.78   17.4%
+   16     78.15     0.722    0.9%
+   21     79.27     1.254    1.5%
+   27     78.31     1.237    1.5%
+   32     79.06     1.107    1.4%
+   37     80.64     2.414    2.9%
+   42      81.9     3.721    4.5%
+   47     80.32     3.636    4.5%
+   53     79.03     1.092    1.3%
+   58     79.02     0.881    1.1%
+   63     78.69     1.252    1.5%
+   68     79.34     0.751    0.9%
+   73     79.59     0.449    0.5%
+   79     79.22     0.858    1.0%
+   84      79.5     0.929    1.1%
+   89     81.03     2.623    3.2%
+   94     78.99      1.04    1.3%
+   99     78.19     1.015    1.2%
+  105      78.9     1.471    1.8%
+  110     79.64     0.955    1.1%
+  115      79.4     1.424    1.7%
+  120      79.2     1.148    1.4%
+  125     79.64     0.865    1.0%
+  131     81.36     2.958    3.6%
+  136     61.68      4.01    6.5%
+  141     63.06     5.024    7.9%
+  146     64.58     9.327   14.4%
+  151     62.05     5.798    9.3%
+  157     59.75     3.001    5.0%
+  162     59.45     2.949    4.9%
+  167      58.3     1.893    3.2%
+  172     60.36      4.16    6.8%
+  177     60.84     5.872    9.6%
+  183     59.86     5.942    9.9%
+  188     59.06     3.035    5.1%
+  193     58.13     1.473    2.5%
+  198     60.09     3.375    5.6%
+  203     58.86     2.395    4.0%
+  209     61.95     7.243   11.6%
+  214     79.24     12.82   16.1%
+  219     63.01      5.19    8.2%
+  224     61.53      9.94   16.1%
+  229     66.28     11.38   17.1%
+  235     75.11     6.087    8.1%
+  240     79.36     0.805    1.0%
+  245     135.9     16.26   11.9%
+  250     78.78     0.598    0.7%
+  256     79.11     1.581    1.9%
+
+Quality and confidence:
+param     error
+l         0.008
+
+Model:
+Time ~=    76.78
+    + l        0
+              µs
+
+Reads = 4 + (0 * l)
+Writes = 3 + (0 * l)
+Recorded proof Size = 322 + (0 * l)
+
+Pallet: "pallet_healthcare", Extrinsic: "grant_access", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Records` (r:1 w:0)
+Proof: `Healthcare::Records` (`max_values`: None, `max_size`: Some(125), added: 2600, mode: `MaxEncodedLen`)
+Storage: `Healthcare::AccessGrants` (r:1 w:1)
+Proof: `Healthcare::AccessGrants` (`max_values`: None, `max_size`: Some(202), added: 2677, mode: `MaxEncodedLen`)
+Storage: `Healthcare::GrantCount` (r:1 w:1)
+Proof: `Healthcare::GrantCount` (`max_values`: None, `max_size`: Some(28), added: 2503, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    59.51
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 225
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    59.51
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 225
+
+Pallet: "pallet_healthcare", Extrinsic: "revoke_access", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Records` (r:1 w:0)
+Proof: `Healthcare::Records` (`max_values`: None, `max_size`: Some(125), added: 2600, mode: `MaxEncodedLen`)
+Storage: `Healthcare::AccessGrants` (r:1 w:1)
+Proof: `Healthcare::AccessGrants` (`max_values`: None, `max_size`: Some(202), added: 2677, mode: `MaxEncodedLen`)
+Storage: `Healthcare::GrantCount` (r:1 w:1)
+Proof: `Healthcare::GrantCount` (`max_values`: None, `max_size`: Some(28), added: 2503, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    66.71
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 402
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    66.71
+              µs
+
+Reads = 3
+Writes = 2
+Recorded proof Size = 402
+
+Pallet: "pallet_healthcare", Extrinsic: "erase_record", Lowest values: [], Highest values: [], Steps: 50, Repeat: 20
+Raw Storage Info
+========
+Storage: `Healthcare::Records` (r:1 w:1)
+Proof: `Healthcare::Records` (`max_values`: None, `max_size`: Some(125), added: 2600, mode: `MaxEncodedLen`)
+Storage: `Healthcare::AccessGrants` (r:32 w:32)
+Proof: `Healthcare::AccessGrants` (`max_values`: None, `max_size`: Some(202), added: 2677, mode: `MaxEncodedLen`)
+Storage: `Healthcare::GrantCount` (r:0 w:1)
+Proof: `Healthcare::GrantCount` (`max_values`: None, `max_size`: Some(28), added: 2503, mode: `MaxEncodedLen`)
+Storage: `Healthcare::RecordCiphertext` (r:0 w:1)
+Proof: `Healthcare::RecordCiphertext` (`max_values`: None, `max_size`: Some(65564), added: 68039, mode: `MaxEncodedLen`)
+Storage: `Healthcare::RecordLocator` (r:0 w:1)
+Proof: `Healthcare::RecordLocator` (`max_values`: None, `max_size`: Some(282), added: 2757, mode: `MaxEncodedLen`)
+
+Median Slopes Analysis
+========
+-- Extrinsic Time --
+
+Model:
+Time ~=    66.68
+    + g    2.258
+              µs
+
+Reads = 1 + (1 * g)
+Writes = 4 + (1 * g)
+Recorded proof Size = 308 + (86 * g)
+
+Min Squares Analysis
+========
+-- Extrinsic Time --
+
+Data points distribution:
+    g   mean µs  sigma µs       %
+    0     65.11     1.173    1.8%
+    1     68.17      1.13    1.6%
+    2     74.21     1.983    2.6%
+    3        75     1.064    1.4%
+    4     77.97     1.088    1.3%
+    5     82.24     0.997    1.2%
+    6     84.97     1.013    1.1%
+    7     90.31     2.134    2.3%
+    8     90.29     0.519    0.5%
+    9     87.39     8.706    9.9%
+   10     72.11     2.018    2.7%
+   11     79.37     7.286    9.1%
+   12     80.43     7.606    9.4%
+   13     85.59     8.305    9.7%
+   14     89.43     9.072   10.1%
+   15     85.75     6.952    8.1%
+   16     93.88        11   11.7%
+   17     102.1     10.91   10.6%
+   18     90.32     4.029    4.4%
+   19     94.15     4.614    4.9%
+   20     102.8     11.17   10.8%
+   21     105.9     11.06   10.4%
+   22     105.7     9.695    9.1%
+   23     133.6     16.98   12.7%
+   24     114.2      9.85    8.6%
+   25     135.2     7.956    5.8%
+   26     123.1     13.24   10.7%
+   27       128     21.41   16.7%
+   28     120.9     10.02    8.2%
+   29     125.8     7.306    5.8%
+   30     139.4      14.2   10.1%
+   31     141.7     13.14    9.2%
+   32     133.7     10.13    7.5%
+
+Quality and confidence:
+param     error
+g         0.056
+
+Model:
+Time ~=    64.56
+    + g     2.14
+              µs
+
+Reads = 1 + (1 * g)
+Writes = 4 + (1 * g)
+Recorded proof Size = 303 + (87 * g)
+
+Created file: "runtime/src/weights/pallet_healthcare.rs"

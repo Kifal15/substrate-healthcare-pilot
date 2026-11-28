@@ -1,0 +1,135 @@
+{
+  "label": "fabric profile=matched rate=80 workload=record-onchain size=65536",
+  "platform": "fabric-2.5.16",
+  "workload": "record-onchain",
+  "recordSizeBytes": 65536,
+  "durationS": 60,
+  "workers": 8,
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 139.8082805175781,
+    "wallElapsedS": 139.808,
+    "driftPct": -0.00020064446618362527
+  },
+  "startedAt": "2026-10-20T21:20:04.877Z",
+  "counts": {
+    "planned": 4800,
+    "submitted": 4800,
+    "rpcRejected": 7,
+    "included": 4793,
+    "finalized": 4793,
+    "dispatchSucceeded": 4793,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 0
+  },
+  "rpcErrors": {
+    "rpc error: code = DeadlineExceeded desc = context deadline exceeded": 5,
+    "rpc error: code = DeadlineExceeded desc = stream terminated by RST_STREAM with error code: CANCEL": 2
+  },
+  "invalidCodes": {},
+  "offeredRateTps": 80,
+  "achievedSubmitRateTps": 80.0169348992306,
+  "throughput": {
+    "steady": {
+      "successfulTxs": 4761,
+      "blocks": 198,
+      "spanS": 135.69555712890624,
+      "tps": 35.08589448862507
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 4793,
+      "mean": 28.54607733792287,
+      "sd": 25.28527977567503,
+      "min": 0.44341748046875,
+      "p50": 26.8345224609375,
+      "p95": 78.10110595703125,
+      "p99": 79.25629858398437,
+      "max": 80.7525419921875
+    },
+    "finality": {
+      "n": 4793,
+      "mean": 28.54607733792287,
+      "sd": 25.28527977567503,
+      "min": 0.44341748046875,
+      "p50": 26.8345224609375,
+      "p95": 78.10110595703125,
+      "p99": 79.25629858398437,
+      "max": 80.7525419921875
+    },
+    "endorse": {
+      "n": 4793,
+      "mean": 1.585861850381173,
+      "sd": 1.2858541823492557,
+      "min": 0.0321826171875,
+      "p50": 1.315126220703125,
+      "p95": 3.992293212890625,
+      "p99": 4.5872919921875,
+      "max": 5.098330322265625
+    },
+    "order": {
+      "n": 4793,
+      "mean": 2.3749794393149832,
+      "sd": 2.714390388820183,
+      "min": 0.00800244140625,
+      "p50": 1.64065283203125,
+      "p95": 7.66634765625,
+      "p99": 8.58130078125,
+      "max": 9.715156982421876
+    },
+    "commitWait": {
+      "n": 4793,
+      "mean": 24.585236048226637,
+      "sd": 23.264053441983368,
+      "min": 0.346625732421875,
+      "p50": 19.852726806640625,
+      "p95": 70.93775952148438,
+      "p99": 72.45629858398438,
+      "max": 72.62916918945312
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 200,
+    "extrinsics": {
+      "n": 200,
+      "mean": 24,
+      "sd": 6.139091318025435,
+      "min": 1,
+      "p50": 26,
+      "p95": 26,
+      "p99": 26,
+      "max": 26
+    },
+    "sizeBytes": {
+      "n": 200,
+      "mean": 3801694.785,
+      "sd": 972183.4962520562,
+      "min": 159424,
+      "p50": 4118413,
+      "p95": 4118421,
+      "p99": 4118424,
+      "max": 4118425
+    }
+  },
+  "blockIntervalS": {
+    "n": 199,
+    "mean": 0.6821002203399811,
+    "sd": 1.4294880631131937,
+    "min": 0.006597900390625,
+    "p50": 0.24478173828125,
+    "p95": 2.183688232421875,
+    "p99": 6.984578369140625,
+    "max": 14.365690673828125
+  },
+  "txBytes": {
+    "n": 4800,
+    "mean": 88760.996875,
+    "sd": 0.055820099582491296,
+    "min": 88760,
+    "p50": 88761,
+    "p95": 88761,
+    "p99": 88761,
+    "max": 88761
+  }
+}

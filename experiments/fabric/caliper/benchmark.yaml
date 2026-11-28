@@ -1,0 +1,33 @@
+# Cross-check of loadgen-fabric.mjs against Hyperledger Caliper's own measurements.
+# Fixed-rate (open-loop) rounds of the off-chain record write, 60 s each.
+test:
+  name: healthcare-crosscheck
+  description: AddRecordOffchain at fixed rates (cross-check of the custom Fabric load generator)
+  workers:
+    # 4 workers could not generate more than ~310 tx/s; 8 matches loadgen-fabric's default.
+    number: 8
+  rounds:
+    - label: offchain-50tps
+      txDuration: 60
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      workload:
+        module: workload.js
+    - label: offchain-200tps
+      txDuration: 60
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 200
+      workload:
+        module: workload.js
+    - label: offchain-400tps
+      txDuration: 60
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 400
+      workload:
+        module: workload.js

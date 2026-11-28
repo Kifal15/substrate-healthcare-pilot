@@ -1,0 +1,42 @@
+--- sweep pass
+commit: 93a0f51a253635dad27717cf22eb24dea3578b12
+authorities: 3 5 7
+rates: 10 25 50 100 200 400
+reps: 5  duration: 120  workload: record-offchain  size: 1024
+started: 2026-10-19T07:37:34+08:00
+clock (chronyc tracking):
+  Reference ID    : 50484330 (PHC0)
+  Stratum         : 1
+  Ref time (UTC)  : Sun Oct 18 23:37:24 2026
+  System time     : 0.000002042 seconds slow of NTP time
+  Last offset     : -0.000001934 seconds
+  RMS offset      : 0.000170637 seconds
+  Frequency       : 0.448 ppm slow
+  Residual freq   : -0.038 ppm
+  Skew            : 1.358 ppm
+  Root delay      : 0.000000001 seconds
+  Root dispersion : 0.000028098 seconds
+  Update interval : 8.0 seconds
+  Leap status     : Normal
+finished: 2026-10-19T14:46:38+08:00
+--- sweep pass
+commit: ea469b8cb41379c4a4a08e5a7ef5b52692932c28
+authorities: 3
+rates: 225 250 300
+reps: 5  duration: 120  workload: record-offchain  size: 1024
+started: 2026-10-20T10:44:10+08:00
+clock (chronyc tracking):
+  Reference ID    : 6F5A9E86 (server1.kamon.la)
+  Stratum         : 3
+  Ref time (UTC)  : Tue Oct 20 02:44:08 2026
+  System time     : 0.487820566 seconds slow of NTP time
+  Last offset     : +0.010380635 seconds
+  RMS offset      : 0.010380635 seconds
+  Frequency       : 5.749 ppm slow
+  Residual freq   : -169.393 ppm
+  Skew            : 0.167 ppm
+  Root delay      : 0.014880915 seconds
+  Root dispersion : 0.001995623 seconds
+  Update interval : 0.6 seconds
+  Leap status     : Normal
+finished: 2026-10-20T12:13:58+08:00

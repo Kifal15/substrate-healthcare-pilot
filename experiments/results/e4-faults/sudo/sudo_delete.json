@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": 0,
+    "ciphertextBytes": 1024,
+    "storedInBlock": 10
+  },
+  "privilege": {
+    "nonRootCallRejectedWith": "sudo.RequireSudo"
+  },
+  "afterKillStorage": {
+    "ciphertextInState": false,
+    "recordMetaInState": true
+  },
+  "history": {
+    "blocksCompared": 11,
+    "allBlockHashesUnchanged": true,
+    "storingBlockStillContainsCiphertext": true
+  },
+  "audit": {
+    "deletionBlock": 14,
+    "deletionExtrinsicFound": true,
+    "signedBy": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signerIsSudoKey": true,
+    "sudidResult": "Ok"
+  }
+}

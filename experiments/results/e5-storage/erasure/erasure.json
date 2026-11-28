@@ -1,0 +1,60 @@
+{
+  "recordSizeBytes": {
+    "plaintext": 4068,
+    "ciphertext": 4096,
+    "wrappedKey": 92
+  },
+  "blocks": {
+    "onchainStored": "0x861ca02d127eb16042d903c534e73f8b1b6c2254745137500548c7b2da9f7d3b",
+    "offchainStored": "0xb1aadc5caf7896ce9249c2dbed3ff386c4ed15bd609308c8decceda2979ecc5e",
+    "erased": [
+      "0x3f910fe7de1a3c0fc3cfa4d92c378b43fef82d59776fc47078cfbf50579a0640",
+      "0xbefeb1bdce1961180d1c3c04d1dd9fb7b878961170d0882620ea0fa031aad139"
+    ],
+    "bestNumber": 33,
+    "finalized": "0xbefeb1bdce1961180d1c3c04d1dd9fb7b878961170d0882620ea0fa031aad139"
+  },
+  "beforeErasure": {
+    "onchainReadable": true,
+    "offchainReadable": true,
+    "strangerKeyRejected": true
+  },
+  "afterErasure": {
+    "stateStillPresent": {
+      "onchain": {
+        "record": false,
+        "ciphertext": false,
+        "grant": false
+      },
+      "offchain": {
+        "record": false,
+        "locator": false,
+        "grant": false
+      }
+    },
+    "blockHistory": {
+      "onchain": {
+        "ciphertextInBlockBody": true,
+        "wrappedKeyInBlockBody": true
+      },
+      "offchain": {
+        "ciphertextInBlockBody": false,
+        "wrappedKeyInBlockBody": true,
+        "contentHashInBlockBody": true,
+        "locatorInBlockBody": true
+      }
+    },
+    "historicalState": {
+      "ciphertextAtStoreBlock": true
+    },
+    "recoverableFromHistory": {
+      "onchain": {
+        "recovered": true
+      },
+      "offchain": {
+        "recovered": false,
+        "reason": "ENOENT: no such file or directory, open '/home/kifal/results/e5/main/erasure/offchain-store/a8c45982da0c9f38995ce6c34ca6b7a4ac06bb778b5a5e69e6cfcd8954909430.bin"
+      }
+    }
+  }
+}

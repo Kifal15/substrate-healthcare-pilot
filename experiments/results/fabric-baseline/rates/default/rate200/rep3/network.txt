@@ -1,0 +1,6 @@
+  BatchTimeout: 2s
+  MaxMessageCount: 10
+  AbsoluteMaxBytes: 99 MB
+  PreferredMaxBytes: 512 KB
+  peers with raised gateway limit: 0
+fabric network up: profile=default channel=healthchannel chaincode=healthcare

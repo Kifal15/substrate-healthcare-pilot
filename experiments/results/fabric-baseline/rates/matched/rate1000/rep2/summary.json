@@ -1,0 +1,135 @@
+{
+  "label": "fabric profile=matched rate=1000 workload=record-offchain size=0",
+  "platform": "fabric-2.5.16",
+  "workload": "record-offchain",
+  "recordSizeBytes": null,
+  "durationS": 120,
+  "workers": 8,
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 150.511892578125,
+    "wallElapsedS": 150.512,
+    "driftPct": 0.00007137102135915365
+  },
+  "startedAt": "2026-10-20T17:29:59.071Z",
+  "counts": {
+    "planned": 120000,
+    "submitted": 120000,
+    "rpcRejected": 55777,
+    "included": 64223,
+    "finalized": 64223,
+    "dispatchSucceeded": 64223,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 0
+  },
+  "rpcErrors": {
+    "2 UNKNOWN: too many requests for /gateway.Gateway, exceeding concurrency limit (5000)": 55776,
+    "9 FAILED_PRECONDITION: no combination of peers can be derived which satisfy the endorsement policy: no peer combination ": 1
+  },
+  "invalidCodes": {},
+  "offeredRateTps": 1000,
+  "achievedSubmitRateTps": 998.7343918796262,
+  "throughput": {
+    "steady": {
+      "successfulTxs": 63404,
+      "blocks": 141,
+      "spanS": 142.561119140625,
+      "tps": 444.7495949962141
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 64223,
+      "mean": 52.769387647208966,
+      "sd": 20.358002203234836,
+      "min": 5.146894287109375,
+      "p50": 58.2914658203125,
+      "p95": 75.60563500976562,
+      "p99": 87.90031518554687,
+      "max": 110.77500952148438
+    },
+    "finality": {
+      "n": 64223,
+      "mean": 52.769387647208966,
+      "sd": 20.358002203234836,
+      "min": 5.146894287109375,
+      "p50": 58.2914658203125,
+      "p95": 75.60563500976562,
+      "p99": 87.90031518554687,
+      "max": 110.77500952148438
+    },
+    "endorse": {
+      "n": 64223,
+      "mean": 15.983157001547017,
+      "sd": 9.198596560650047,
+      "min": 0.1604013671875,
+      "p50": 16.121202880859375,
+      "p95": 33.917357666015626,
+      "p99": 44.3277197265625,
+      "max": 81.62267602539063
+    },
+    "order": {
+      "n": 64223,
+      "mean": 14.889619453602252,
+      "sd": 6.825342438471996,
+      "min": 0.0493408203125,
+      "p50": 16.071864013671874,
+      "p95": 23.85885693359375,
+      "p99": 24.8880048828125,
+      "max": 42.36796240234375
+    },
+    "commitWait": {
+      "n": 64223,
+      "mean": 21.896611192059783,
+      "sd": 10.157888936420079,
+      "min": 1.34607177734375,
+      "p50": 24.486480712890625,
+      "p95": 34.51076440429687,
+      "p99": 35.69830737304687,
+      "max": 53.30302783203125
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 142,
+    "extrinsics": {
+      "n": 142,
+      "mean": 613.556338028169,
+      "sd": 193.5200440311393,
+      "min": 2,
+      "p50": 757,
+      "p95": 757,
+      "p99": 757,
+      "max": 757
+    },
+    "sizeBytes": {
+      "n": 142,
+      "mean": 3402744.3380281692,
+      "sd": 1072921.5084539724,
+      "min": 12149,
+      "p50": 4197511,
+      "p95": 4198229,
+      "p99": 4198252,
+      "max": 4198274
+    }
+  },
+  "blockIntervalS": {
+    "n": 141,
+    "mean": 1.0111869320700353,
+    "sd": 0.6645190690709945,
+    "min": 0.001826904296875,
+    "p50": 0.884647705078125,
+    "p95": 2.045431396484375,
+    "p99": 2.345664306640625,
+    "max": 2.621456298828125
+  },
+  "txBytes": {
+    "n": 120000,
+    "mean": 1432.7500416666667,
+    "sd": 0.47393498504523424,
+    "min": 1427,
+    "p50": 1433,
+    "p95": 1433,
+    "p99": 1433,
+    "max": 1433
+  }
+}

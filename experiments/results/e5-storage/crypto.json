@@ -1,0 +1,82 @@
+{
+  "node": "v18.19.1",
+  "iterations": 2000,
+  "results": [
+    {
+      "ciphertextBytes": 1024,
+      "encryptAndHash": {
+        "medianUs": 53.500000009080395,
+        "p95Us": 144.99999998952262
+      },
+      "wrapKey": {
+        "medianUs": 730.9999999997672,
+        "p95Us": 1266.1000000080094
+      },
+      "unwrapKey": {
+        "medianUs": 350.8999999903608,
+        "p95Us": 458.6999999883119
+      },
+      "verifyAndDecrypt": {
+        "medianUs": 28.90000000479631,
+        "p95Us": 100.99999999511056
+      }
+    },
+    {
+      "ciphertextBytes": 4096,
+      "encryptAndHash": {
+        "medianUs": 66.59999999101274,
+        "p95Us": 153.49999998579733
+      },
+      "wrapKey": {
+        "medianUs": 670.7000000169501,
+        "p95Us": 914.9000000033993
+      },
+      "unwrapKey": {
+        "medianUs": 337.599999998929,
+        "p95Us": 642.2000000020489
+      },
+      "verifyAndDecrypt": {
+        "medianUs": 35.40000002249144,
+        "p95Us": 65.0000000023283
+      }
+    },
+    {
+      "ciphertextBytes": 16384,
+      "encryptAndHash": {
+        "medianUs": 97.29999999399297,
+        "p95Us": 201.59999997122213
+      },
+      "wrapKey": {
+        "medianUs": 701.0000000009313,
+        "p95Us": 845.7000000053085
+      },
+      "unwrapKey": {
+        "medianUs": 332.2000000043772,
+        "p95Us": 453.09999998426065
+      },
+      "verifyAndDecrypt": {
+        "medianUs": 82.80000000377186,
+        "p95Us": 178.09999999008141
+      }
+    },
+    {
+      "ciphertextBytes": 65536,
+      "encryptAndHash": {
+        "medianUs": 349.19999999692664,
+        "p95Us": 750.2000000094995
+      },
+      "wrapKey": {
+        "medianUs": 714.3000000505708,
+        "p95Us": 1281.4999999827705
+      },
+      "unwrapKey": {
+        "medianUs": 336.6999999852851,
+        "p95Us": 593.6999999685213
+      },
+      "verifyAndDecrypt": {
+        "medianUs": 315.7999999821186,
+        "p95Us": 579.4999999925494
+      }
+    }
+  ]
+}

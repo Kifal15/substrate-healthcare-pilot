@@ -1,0 +1,131 @@
+{
+  "label": "N=3 rate=25 workload=record-offchain size=1024",
+  "workload": "record-offchain",
+  "recordSizeBytes": null,
+  "durationS": 120,
+  "senders": 200,
+  "endpoints": [
+    "ws://127.0.0.1:9944",
+    "ws://127.0.0.1:9945",
+    "ws://127.0.0.1:9946"
+  ],
+  "chain": "Healthchain local-3",
+  "nodeVersion": "0.1.0-f7ec5a9545f",
+  "runtime": "solochain-template-runtime/100",
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 145.99315795898437,
+    "wallElapsedS": 145.993,
+    "driftPct": -0.0001081961556166744
+  },
+  "startedAt": "2026-10-19T00:03:42.490Z",
+  "counts": {
+    "planned": 3000,
+    "submitted": 3000,
+    "rpcRejected": 0,
+    "included": 3000,
+    "finalized": 3000,
+    "dispatchSucceeded": 3000,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 0
+  },
+  "rpcErrors": {},
+  "offeredRateTps": 25,
+  "achievedSubmitRateTps": 25.008228059116693,
+  "throughput": {
+    "successfulTxs": 3000,
+    "spanS": 126,
+    "tps": 23.80952380952381,
+    "steady": {
+      "successfulTxs": 2850,
+      "blocks": 19,
+      "spanS": 114,
+      "tps": 25
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 3000,
+      "mean": 3.1637171504720043,
+      "sd": 1.7299466436243285,
+      "min": 0.1195498046875,
+      "p50": 3.163841796875,
+      "p95": 5.85085546875,
+      "p99": 6.097549072265625,
+      "max": 6.224078857421875
+    },
+    "finality": {
+      "n": 3000,
+      "mean": 16.53560136173506,
+      "sd": 1.7628151882508456,
+      "min": 12.93503759765625,
+      "p50": 16.54681689453125,
+      "p95": 19.272204833984375,
+      "p99": 19.759478515625,
+      "max": 20.18672802734375
+    },
+    "rpcAck": {
+      "n": 3000,
+      "mean": 0.003607075032552084,
+      "sd": 0.012945818561478608,
+      "min": 0.001119140625,
+      "p50": 0.002279052734375,
+      "p95": 0.00262890625,
+      "p99": 0.09050390625,
+      "max": 0.169381103515625
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 21,
+    "extrinsics": {
+      "n": 21,
+      "mean": 143.85714285714286,
+      "sd": 25.56029286664321,
+      "min": 38,
+      "p50": 151,
+      "p95": 151,
+      "p99": 151,
+      "max": 151
+    },
+    "sizeBytes": {
+      "n": 21,
+      "mean": 33195.95238095238,
+      "sd": 5904.63472601134,
+      "min": 8742,
+      "p50": 34846,
+      "p95": 34846,
+      "p99": 34846,
+      "max": 34846
+    },
+    "normalFullness": {
+      "n": 21,
+      "mean": 0.10214951847619046,
+      "sd": 0.01827680125906606,
+      "min": 0.026456725285333334,
+      "p50": 0.1072569944,
+      "p95": 0.1072569944,
+      "p99": 0.1072569944,
+      "max": 0.1072569944
+    }
+  },
+  "blockIntervalS": {
+    "n": 24,
+    "mean": 5.999958333333335,
+    "sd": 0.0008064504441321947,
+    "min": 5.999,
+    "p50": 6,
+    "p95": 6.001,
+    "p99": 6.001,
+    "max": 6.001
+  },
+  "txBytes": {
+    "n": 3000,
+    "mean": 231,
+    "sd": 0,
+    "min": 231,
+    "p50": 231,
+    "p95": 231,
+    "p99": 231,
+    "max": 231
+  }
+}

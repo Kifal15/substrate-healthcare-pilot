@@ -1,0 +1,200 @@
+[34m2026-10-20 21:27:04.112 UTC 5feb INFO[0m [comm.grpc.server] [34;1m1[0m -> unary call completed grpc.service=gateway.Gateway grpc.method=CommitStatus grpc.request_deadline=2026-10-20T21:36:18.882Z grpc.peer_address=172.18.0.1:33358 grpc.code=OK grpc.call_duration=45.230744381s
+[34m2026-10-20 21:27:04.112 UTC 5fec INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [147] from buffer channel=healthchannel
+[34m2026-10-20 21:27:04.121 UTC 5fed INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [147] in 8ms
+[34m2026-10-20 21:27:04.229 UTC 5fee INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [147] with 8 transaction(s) in 103ms (state_validation=4ms block_and_pvtdata_commit=52ms state_commit=29ms) commitHash=[3c78aca34aea69216dbf47f2e54572ac5dbc947728a380ab3aa2dd9bf198605a]
+[34m2026-10-20 21:27:04.231 UTC 5fef INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [148] from buffer channel=healthchannel
+[34m2026-10-20 21:27:04.279 UTC 5ff0 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [148] in 48ms
+[34m2026-10-20 21:27:04.480 UTC 5ff1 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [148] with 26 transaction(s) in 190ms (state_validation=8ms block_and_pvtdata_commit=125ms state_commit=29ms) commitHash=[0c4ca091eb510ca425d6478b1b09104cce14efdc01e70bda2eafd9c143b08ea4]
+[34m2026-10-20 21:27:04.481 UTC 5ff2 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [149] from buffer channel=healthchannel
+[34m2026-10-20 21:27:04.510 UTC 5ff3 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [149] in 28ms
+[34m2026-10-20 21:27:04.660 UTC 5ff4 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [149] with 26 transaction(s) in 141ms (state_validation=8ms block_and_pvtdata_commit=73ms state_commit=33ms) commitHash=[4505a5b13ec072493545ec20ddbd3014cdac6fc920a0849c9b8d6fb828efad2d]
+[34m2026-10-20 21:27:04.662 UTC 5ff5 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [150] from buffer channel=healthchannel
+[34m2026-10-20 21:27:04.684 UTC 5ff6 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [150] in 21ms
+[34m2026-10-20 21:27:04.821 UTC 5ff7 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [150] with 26 transaction(s) in 124ms (state_validation=9ms block_and_pvtdata_commit=52ms state_commit=33ms) commitHash=[e7d4da429dd37bce9936efaa0115e76507db7e4cfa3dd3efd1e4f766efe1eb61]
+[34m2026-10-20 21:27:04.823 UTC 5ff8 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [151] from buffer channel=healthchannel
+[34m2026-10-20 21:27:04.848 UTC 5ff9 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [151] in 24ms
+[34m2026-10-20 21:27:04.994 UTC 5ffa INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [151] with 26 transaction(s) in 136ms (state_validation=9ms block_and_pvtdata_commit=74ms state_commit=30ms) commitHash=[5918a54210190d22563a90dbf4873f4f5eecc25dc33c3119171768c3e89bea50]
+[34m2026-10-20 21:27:04.995 UTC 5ffb INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [152] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.003 UTC 5ffc INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [152] in 7ms
+[34m2026-10-20 21:27:05.078 UTC 5ffd INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [152] with 4 transaction(s) in 71ms (state_validation=2ms block_and_pvtdata_commit=33ms state_commit=5ms) commitHash=[d1b6f9da5bbcf28dc848015da7960b7a7b675bc95ed8b163c98bce674fb4f1d0]
+[34m2026-10-20 21:27:05.079 UTC 5ffe INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [153] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.103 UTC 5fff INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [153] in 23ms
+[34m2026-10-20 21:27:05.271 UTC 6000 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [153] with 26 transaction(s) in 158ms (state_validation=9ms block_and_pvtdata_commit=72ms state_commit=41ms) commitHash=[09d8693919f63d7566862755de0a7c9696b8bb34dcb2e2957e031b7d5c96e918]
+[34m2026-10-20 21:27:05.273 UTC 6001 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [154] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.306 UTC 6002 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [154] in 32ms
+[34m2026-10-20 21:27:05.470 UTC 6003 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [154] with 26 transaction(s) in 148ms (state_validation=13ms block_and_pvtdata_commit=73ms state_commit=31ms) commitHash=[59b6d1bf3443d3e34c307f19b5c27eade2aaa33d982b88fdf1e7fc6ff1071074]
+[34m2026-10-20 21:27:05.471 UTC 6004 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [155] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.499 UTC 6005 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [155] in 27ms
+[34m2026-10-20 21:27:05.634 UTC 6006 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [155] with 26 transaction(s) in 124ms (state_validation=9ms block_and_pvtdata_commit=67ms state_commit=19ms) commitHash=[7f43c090a693d5f48de6ba3285eda2d92f7a6a6e82000ba9e80e6d96a9b66d60]
+[34m2026-10-20 21:27:05.636 UTC 6007 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [156] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.657 UTC 6008 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [156] in 20ms
+[34m2026-10-20 21:27:05.810 UTC 6009 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [156] with 26 transaction(s) in 127ms (state_validation=9ms block_and_pvtdata_commit=57ms state_commit=41ms) commitHash=[ab9563ae509c8f13d5d7e6fd816008b3304f83ce2f46725317aa93b416621e3e]
+[34m2026-10-20 21:27:05.811 UTC 600a INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [157] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.820 UTC 600b INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [157] in 8ms
+[34m2026-10-20 21:27:05.882 UTC 600c INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [157] with 1 transaction(s) in 62ms (state_validation=0ms block_and_pvtdata_commit=36ms state_commit=11ms) commitHash=[6e61a205be9aabc13eb824736c344205dc6a4d2a26a717f3df57b221ee7e01c8]
+[34m2026-10-20 21:27:05.883 UTC 600d INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [158] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.888 UTC 600e INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [158] in 4ms
+[34m2026-10-20 21:27:05.947 UTC 600f INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [158] with 2 transaction(s) in 58ms (state_validation=0ms block_and_pvtdata_commit=32ms state_commit=5ms) commitHash=[b0e4274eff96049e3c70977ef5c81d6bf2796b19210d452ea97e47a2d5d1cb04]
+[34m2026-10-20 21:27:05.952 UTC 6010 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [159] from buffer channel=healthchannel
+[34m2026-10-20 21:27:05.976 UTC 6011 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [159] in 23ms
+[34m2026-10-20 21:27:06.130 UTC 6012 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [159] with 26 transaction(s) in 142ms (state_validation=11ms block_and_pvtdata_commit=68ms state_commit=34ms) commitHash=[2711cad389b047107bc74ab466da00508a8ed96e786a1863ab93f2f79c4a8cab]
+[34m2026-10-20 21:27:06.132 UTC 6013 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [160] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.157 UTC 6014 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [160] in 24ms
+[34m2026-10-20 21:27:06.299 UTC 6015 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [160] with 26 transaction(s) in 132ms (state_validation=9ms block_and_pvtdata_commit=79ms state_commit=23ms) commitHash=[fa300e610a3406126558e148406fd504c57cf3ebdeb836c63ce4f21e27ddfae1]
+[34m2026-10-20 21:27:06.301 UTC 6016 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [161] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.333 UTC 6017 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [161] in 32ms
+[34m2026-10-20 21:27:06.477 UTC 6018 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [161] with 26 transaction(s) in 134ms (state_validation=9ms block_and_pvtdata_commit=78ms state_commit=18ms) commitHash=[27fa103f6234e80fbcc41f064465ce00c6a45c12759c8416e0ead2ea51b71e76]
+[34m2026-10-20 21:27:06.479 UTC 6019 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [162] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.496 UTC 601a INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [162] in 17ms
+[34m2026-10-20 21:27:06.646 UTC 601b INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [162] with 26 transaction(s) in 131ms (state_validation=13ms block_and_pvtdata_commit=64ms state_commit=29ms) commitHash=[5d58425a53212960bf95923caba62db14da3ef5c6cc9d52646b60780ee389ec7]
+[34m2026-10-20 21:27:06.646 UTC 601c INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [163] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.653 UTC 601d INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [163] in 6ms
+[34m2026-10-20 21:27:06.730 UTC 601e INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [163] with 2 transaction(s) in 76ms (state_validation=0ms block_and_pvtdata_commit=49ms state_commit=20ms) commitHash=[d43d0476c4066ccdb87278b65f45d2b6ed925e75ecca11a0ad8c7f26508346a3]
+[34m2026-10-20 21:27:06.734 UTC 601f INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [164] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.764 UTC 6020 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [164] in 29ms
+[34m2026-10-20 21:27:06.902 UTC 6021 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [164] with 26 transaction(s) in 127ms (state_validation=8ms block_and_pvtdata_commit=65ms state_commit=22ms) commitHash=[c60cf4eb2f1d0cbab2b5ca5754310463675e5f37248280ea9a9569e8a74ef80a]
+[34m2026-10-20 21:27:06.904 UTC 6022 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [165] from buffer channel=healthchannel
+[34m2026-10-20 21:27:06.929 UTC 6023 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [165] in 24ms
+[34m2026-10-20 21:27:07.066 UTC 6024 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [165] with 26 transaction(s) in 122ms (state_validation=9ms block_and_pvtdata_commit=76ms state_commit=18ms) commitHash=[61ad6d5ad3e2726f09fbc5d0505d5cbf8512c3feb3a043fe58aa5aaec8708214]
+[34m2026-10-20 21:27:07.068 UTC 6025 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [166] from buffer channel=healthchannel
+[34m2026-10-20 21:27:07.098 UTC 6026 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [166] in 30ms
+[34m2026-10-20 21:27:07.220 UTC 6027 INFO[0m [comm.grpc.server] [34;1m1[0m -> streaming call completed grpc.service=protos.Deliver grpc.method=Deliver grpc.peer_address=172.18.0.1:45274 error="context finished before block retrieved: context canceled" grpc.code=Unknown grpc.call_duration=1m40.470243274s
+[34m2026-10-20 21:27:07.236 UTC 6028 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [166] with 26 transaction(s) in 128ms (state_validation=8ms block_and_pvtdata_commit=79ms state_commit=19ms) commitHash=[8cb9a90ab49ad3f48c55aa8c0528fd2bcde3a55b9b3cc42222c0e2578875a3bc]
+[34m2026-10-20 21:27:07.237 UTC 6029 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [167] from buffer channel=healthchannel
+[34m2026-10-20 21:27:07.255 UTC 602a INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [167] in 17ms
+[34m2026-10-20 21:27:07.427 UTC 602b INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [167] with 26 transaction(s) in 158ms (state_validation=19ms block_and_pvtdata_commit=88ms state_commit=22ms) commitHash=[8e82863730d7f21a1f019979e9c2ff2b4dab038ef9446676838d989a0c2d2ba4]
+[34m2026-10-20 21:27:07.429 UTC 602c INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [168] from buffer channel=healthchannel
+[34m2026-10-20 21:27:07.447 UTC 602d INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [168] in 18ms
+[34m2026-10-20 21:27:07.632 UTC 602e INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [168] with 26 transaction(s) in 165ms (state_validation=10ms block_and_pvtdata_commit=92ms state_commit=32ms) commitHash=[100de8fa0fa2b5f7d5a6da466a53a75ec4e74c2374519361719fabdfbd6c8489]
+[34m2026-10-20 21:27:07.634 UTC 602f INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [169] from buffer channel=healthchannel
+[34m2026-10-20 21:27:07.649 UTC 6030 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [169] in 15ms
+[34m2026-10-20 21:27:07.795 UTC 6031 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [169] with 26 transaction(s) in 129ms (state_validation=10ms block_and_pvtdata_commit=62ms state_commit=38ms) commitHash=[311448ca2a8f7c82ec534f4c709eb463714ad9f38d2c0bf4e1da40aca137ef77]
+[34m2026-10-20 21:27:07.797 UTC 6032 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [170] from buffer channel=healthchannel
+[34m2026-10-20 21:27:07.817 UTC 6033 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [170] in 20ms
+[34m2026-10-20 21:27:07.983 UTC 6034 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [170] with 26 transaction(s) in 156ms (state_validation=8ms block_and_pvtdata_commit=91ms state_commit=26ms) commitHash=[581c0ee107d3347d8286250507f734746ed1c05b37c15eee415a3c1c196e947b]
+[34m2026-10-20 21:27:07.985 UTC 6035 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [171] from buffer channel=healthchannel
+[34m2026-10-20 21:27:08.000 UTC 6036 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [171] in 14ms
+[34m2026-10-20 21:27:08.157 UTC 6037 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [171] with 26 transaction(s) in 142ms (state_validation=9ms block_and_pvtdata_commit=78ms state_commit=26ms) commitHash=[c62957524a6183f8132d7c2723c7d7edee236602c6105ec36af78dd5a19f2ed4]
+[34m2026-10-20 21:27:08.159 UTC 6038 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [172] from buffer channel=healthchannel
+[34m2026-10-20 21:27:08.186 UTC 6039 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [172] in 27ms
+[34m2026-10-20 21:27:08.368 UTC 603a INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [172] with 26 transaction(s) in 163ms (state_validation=11ms block_and_pvtdata_commit=84ms state_commit=38ms) commitHash=[cd6c371d2549ef09d2ebda45187a8318c78db974b6faf0d01b7bb969561d2ece]
+[34m2026-10-20 21:27:08.370 UTC 603b INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [173] from buffer channel=healthchannel
+[34m2026-10-20 21:27:08.391 UTC 603c INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [173] in 21ms
+[34m2026-10-20 21:27:08.913 UTC 603d INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [173] with 26 transaction(s) in 510ms (state_validation=11ms block_and_pvtdata_commit=191ms state_commit=181ms) commitHash=[f1aeb444cd299d7d408f13f588c5dfea29a4210787b1fefbc6f3b1ca1a3bbe91]
+[34m2026-10-20 21:27:08.916 UTC 603e INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [174] from buffer channel=healthchannel
+[34m2026-10-20 21:27:08.945 UTC 603f INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [174] in 28ms
+[34m2026-10-20 21:27:09.704 UTC 6040 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [174] with 26 transaction(s) in 749ms (state_validation=9ms block_and_pvtdata_commit=411ms state_commit=198ms) commitHash=[664be2a3963902ece2602a3a6a9cd42ff3e51f5a95be2bf55e239913f149f540]
+[34m2026-10-20 21:27:09.706 UTC 6041 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [175] from buffer channel=healthchannel
+[34m2026-10-20 21:27:09.749 UTC 6042 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [175] in 42ms
+[34m2026-10-20 21:27:10.389 UTC 6043 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [175] with 26 transaction(s) in 629ms (state_validation=10ms block_and_pvtdata_commit=361ms state_commit=159ms) commitHash=[47a97684e33ade3c0db9bfade10d08091805caca2d1a902cf060748471ef0189]
+[34m2026-10-20 21:27:10.391 UTC 6044 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [176] from buffer channel=healthchannel
+[34m2026-10-20 21:27:10.410 UTC 6045 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [176] in 19ms
+[34m2026-10-20 21:27:15.414 UTC 6046 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [176] with 26 transaction(s) in 4993ms (state_validation=9ms block_and_pvtdata_commit=262ms state_commit=4596ms) commitHash=[d496ee134d1f174066fcc42c4389c3deea432d8d9bb0fe30e67a3c88f4b568e2]
+[34m2026-10-20 21:27:15.416 UTC 6047 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [177] from buffer channel=healthchannel
+[34m2026-10-20 21:27:15.439 UTC 6048 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [177] in 22ms
+[34m2026-10-20 21:27:15.859 UTC 6049 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [177] with 26 transaction(s) in 406ms (state_validation=9ms block_and_pvtdata_commit=196ms state_commit=125ms) commitHash=[a99a2d7863bd0c21c39c4b8b4912bcf874910e014c3ee2d5de4d293b6e55be24]
+[34m2026-10-20 21:27:15.861 UTC 604a INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [178] from buffer channel=healthchannel
+[34m2026-10-20 21:27:15.879 UTC 604b INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [178] in 18ms
+[34m2026-10-20 21:27:16.442 UTC 604c INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [178] with 26 transaction(s) in 548ms (state_validation=10ms block_and_pvtdata_commit=252ms state_commit=158ms) commitHash=[c00aeae2b6072b5046020257f0bbc716f901309caef41dcb870fe000cca9f30f]
+[34m2026-10-20 21:27:16.444 UTC 604d INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [179] from buffer channel=healthchannel
+[34m2026-10-20 21:27:16.474 UTC 604e INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [179] in 29ms
+[34m2026-10-20 21:27:17.606 UTC 604f INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [179] with 26 transaction(s) in 1121ms (state_validation=9ms block_and_pvtdata_commit=725ms state_commit=245ms) commitHash=[a8a08b436d142a29469fab9a81d02c9e85d1e88e1c8c07868e29a1422882969d]
+[34m2026-10-20 21:27:17.608 UTC 6050 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [180] from buffer channel=healthchannel
+[34m2026-10-20 21:27:17.643 UTC 6051 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [180] in 34ms
+[34m2026-10-20 21:27:18.594 UTC 6052 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [180] with 26 transaction(s) in 941ms (state_validation=9ms block_and_pvtdata_commit=583ms state_commit=309ms) commitHash=[f1fbe6ab48ab21dacfeeeec7cec09a1ccf1e318144eedefe8c870733758360e1]
+[34m2026-10-20 21:27:18.596 UTC 6053 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [181] from buffer channel=healthchannel
+[34m2026-10-20 21:27:18.614 UTC 6054 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [181] in 18ms
+[34m2026-10-20 21:27:20.406 UTC 6055 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [181] with 26 transaction(s) in 1776ms (state_validation=9ms block_and_pvtdata_commit=1342ms state_commit=195ms) commitHash=[f07fe822657cbca6335b723ea53cbe65859a3bdd94785ee87d5cff2a13d1c8be]
+[34m2026-10-20 21:27:20.409 UTC 6056 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [182] from buffer channel=healthchannel
+[34m2026-10-20 21:27:20.434 UTC 6057 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [182] in 25ms
+[34m2026-10-20 21:27:21.709 UTC 6058 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [182] with 26 transaction(s) in 1260ms (state_validation=13ms block_and_pvtdata_commit=820ms state_commit=234ms) commitHash=[cd9143de2055be1fc1ef6139091b90735aeafed1f05fc581ab49a0de373f1c0d]
+[34m2026-10-20 21:27:21.711 UTC 6059 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [183] from buffer channel=healthchannel
+[34m2026-10-20 21:27:21.745 UTC 605a INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [183] in 33ms
+[34m2026-10-20 21:27:23.134 UTC 605b INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [183] with 26 transaction(s) in 1378ms (state_validation=9ms block_and_pvtdata_commit=826ms state_commit=333ms) commitHash=[23fc32dc67c610ea06e0fed64a8c1bc1a16b4f1f4f8c49fb109d731e61e554b0]
+[34m2026-10-20 21:27:23.137 UTC 605c INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [184] from buffer channel=healthchannel
+[34m2026-10-20 21:27:23.164 UTC 605d INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [184] in 27ms
+[34m2026-10-20 21:27:24.243 UTC 605e INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [184] with 26 transaction(s) in 1064ms (state_validation=9ms block_and_pvtdata_commit=541ms state_commit=390ms) commitHash=[ec3ff87d28523df6c57b1791a36e092c87ca8080ff04ee8c2d49f62ea637607b]
+[34m2026-10-20 21:27:24.245 UTC 605f INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [185] from buffer channel=healthchannel
+[34m2026-10-20 21:27:24.264 UTC 6060 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [185] in 18ms
+[34m2026-10-20 21:27:25.701 UTC 6061 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [185] with 26 transaction(s) in 1423ms (state_validation=12ms block_and_pvtdata_commit=619ms state_commit=379ms) commitHash=[e3385f11a623c4de744bfe396bbffc9c2ccec2df93c99f89a44a3eb6dadd70ca]
+[34m2026-10-20 21:27:25.704 UTC 6062 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [186] from buffer channel=healthchannel
+[34m2026-10-20 21:27:25.723 UTC 6063 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [186] in 18ms
+[34m2026-10-20 21:27:27.134 UTC 6064 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [186] with 26 transaction(s) in 1401ms (state_validation=9ms block_and_pvtdata_commit=971ms state_commit=276ms) commitHash=[82e383d346bcd3d60539301f0b44d8c81a1f75eb9889d66515b19a7f344b4ba4]
+[34m2026-10-20 21:27:27.136 UTC 6065 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [187] from buffer channel=healthchannel
+[34m2026-10-20 21:27:27.160 UTC 6066 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [187] in 23ms
+[34m2026-10-20 21:27:27.793 UTC 6067 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [187] with 26 transaction(s) in 622ms (state_validation=9ms block_and_pvtdata_commit=435ms state_commit=153ms) commitHash=[492393f79a45de5ba595d37a3da46a79fc75018d626f84196609ed0df65b069b]
+[34m2026-10-20 21:27:27.795 UTC 6068 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [188] from buffer channel=healthchannel
+[34m2026-10-20 21:27:27.816 UTC 6069 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [188] in 20ms
+[34m2026-10-20 21:27:28.071 UTC 606a INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [188] with 26 transaction(s) in 243ms (state_validation=14ms block_and_pvtdata_commit=111ms state_commit=85ms) commitHash=[a84b065bc15e928e73853c925eb0ac39e89af87d758b23dc82b917806d29cef4]
+[34m2026-10-20 21:27:28.074 UTC 606b INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [189] from buffer channel=healthchannel
+[34m2026-10-20 21:27:28.095 UTC 606c INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [189] in 21ms
+[34m2026-10-20 21:27:28.325 UTC 606d INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [189] with 26 transaction(s) in 219ms (state_validation=15ms block_and_pvtdata_commit=120ms state_commit=43ms) commitHash=[1529ecac18b6fd2e818a4cc87615058cdb2df2c83b70f1ed3a6307c533e7f125]
+[34m2026-10-20 21:27:28.327 UTC 606e INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [190] from buffer channel=healthchannel
+[34m2026-10-20 21:27:28.347 UTC 606f INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [190] in 20ms
+[34m2026-10-20 21:27:29.914 UTC 6070 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [190] with 26 transaction(s) in 1549ms (state_validation=10ms block_and_pvtdata_commit=65ms state_commit=1446ms) commitHash=[090375174c590dabcf638a73c05f762b5710d3c65b05aef91170c4ac97ed54c0]
+[34m2026-10-20 21:27:29.916 UTC 6071 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [191] from buffer channel=healthchannel
+[34m2026-10-20 21:27:29.937 UTC 6072 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [191] in 20ms
+[34m2026-10-20 21:27:30.098 UTC 6073 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [191] with 26 transaction(s) in 150ms (state_validation=12ms block_and_pvtdata_commit=95ms state_commit=26ms) commitHash=[e34c80d8dd9e4345a77b16c6743e16a51189cfbd49f10070b7c00197aa6ba4e5]
+[34m2026-10-20 21:27:30.099 UTC 6074 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [192] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.104 UTC 6075 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [192] in 4ms
+[34m2026-10-20 21:27:30.177 UTC 6076 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [192] with 1 transaction(s) in 72ms (state_validation=0ms block_and_pvtdata_commit=44ms state_commit=11ms) commitHash=[8d8da183f43d77eae5e0bc9345852a8b56f4665310b5f69f4a3cedd25078d5ff]
+[34m2026-10-20 21:27:30.178 UTC 6077 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [193] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.198 UTC 6078 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [193] in 19ms
+[34m2026-10-20 21:27:30.350 UTC 6079 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [193] with 26 transaction(s) in 135ms (state_validation=12ms block_and_pvtdata_commit=55ms state_commit=31ms) commitHash=[d8f2a5380ae5626255997ad914cecaa0699e436648b1a2e417fcd6e4a8a6efc2]
+[34m2026-10-20 21:27:30.351 UTC 607a INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [194] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.379 UTC 607b INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [194] in 26ms
+[34m2026-10-20 21:27:30.522 UTC 607c INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [194] with 26 transaction(s) in 129ms (state_validation=10ms block_and_pvtdata_commit=64ms state_commit=30ms) commitHash=[538c0818857f7bf60536780d9a98a038502430216b0c95049141ac5ae9cb83ed]
+[34m2026-10-20 21:27:30.524 UTC 607d INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [195] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.550 UTC 607e INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [195] in 26ms
+[34m2026-10-20 21:27:30.697 UTC 607f INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [195] with 26 transaction(s) in 134ms (state_validation=8ms block_and_pvtdata_commit=77ms state_commit=26ms) commitHash=[269209ed02abc9d289b475ef2348bfdad95e0a0526b78abb7a8045a4f93736b0]
+[34m2026-10-20 21:27:30.698 UTC 6080 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [196] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.731 UTC 6081 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [196] in 31ms
+[34m2026-10-20 21:27:30.874 UTC 6082 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [196] with 26 transaction(s) in 129ms (state_validation=9ms block_and_pvtdata_commit=63ms state_commit=22ms) commitHash=[225a6a8f11b90c28893fb2813c89fe74473a126e33841f763cc3a9303836c443]
+[34m2026-10-20 21:27:30.876 UTC 6083 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [197] from buffer channel=healthchannel
+[34m2026-10-20 21:27:30.906 UTC 6084 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [197] in 30ms
+[34m2026-10-20 21:27:31.064 UTC 6085 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [197] with 26 transaction(s) in 144ms (state_validation=10ms block_and_pvtdata_commit=66ms state_commit=38ms) commitHash=[623798a576a974eb20d2eab91105fa219fea3fa7def8194a7565d7a7932e9191]
+[34m2026-10-20 21:27:31.065 UTC 6086 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [198] from buffer channel=healthchannel
+[34m2026-10-20 21:27:31.091 UTC 6087 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [198] in 25ms
+[34m2026-10-20 21:27:31.272 UTC 6088 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [198] with 26 transaction(s) in 169ms (state_validation=9ms block_and_pvtdata_commit=95ms state_commit=32ms) commitHash=[47a5948486f9e2a91ce21a4f3f741a86ccf2b6f4e4a53e805d3b378ae6c34ddd]
+[34m2026-10-20 21:27:31.274 UTC 6089 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [199] from buffer channel=healthchannel
+[34m2026-10-20 21:27:31.306 UTC 608a INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [199] in 31ms
+[34m2026-10-20 21:27:31.476 UTC 608b INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [199] with 26 transaction(s) in 156ms (state_validation=11ms block_and_pvtdata_commit=80ms state_commit=30ms) commitHash=[ced77d322fa8ac519b159ffce8533b5df5bccaff9906725543a31ab5857b90a3]
+[34m2026-10-20 21:27:31.478 UTC 608c INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [200] from buffer channel=healthchannel
+[34m2026-10-20 21:27:31.504 UTC 608d INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [200] in 26ms
+[34m2026-10-20 21:27:31.646 UTC 608e INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [200] with 26 transaction(s) in 124ms (state_validation=11ms block_and_pvtdata_commit=43ms state_commit=40ms) commitHash=[bce0df174b179bf5de740262a695dd340b3262b5d8bb190a10262812ada57675]
+[34m2026-10-20 21:27:31.647 UTC 608f INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [201] from buffer channel=healthchannel
+[34m2026-10-20 21:27:31.673 UTC 6090 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [201] in 25ms
+[34m2026-10-20 21:27:31.866 UTC 6091 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [201] with 26 transaction(s) in 179ms (state_validation=10ms block_and_pvtdata_commit=71ms state_commit=58ms) commitHash=[9dacdc740faa9858acc33d95281f64fb6d8042428827097138ef0dc48f65f9bc]
+[34m2026-10-20 21:27:31.868 UTC 6092 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [202] from buffer channel=healthchannel
+[34m2026-10-20 21:27:31.896 UTC 6093 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [202] in 28ms
+[34m2026-10-20 21:27:32.041 UTC 6094 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [202] with 26 transaction(s) in 133ms (state_validation=8ms block_and_pvtdata_commit=64ms state_commit=30ms) commitHash=[29609d2da5cbc2787f6d3dccf78b8601dbbd7e71e8d3d7f0e0a6106009ba8e57]
+[34m2026-10-20 21:27:32.043 UTC 6095 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [203] from buffer channel=healthchannel
+[34m2026-10-20 21:27:32.058 UTC 6096 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [203] in 15ms
+[34m2026-10-20 21:27:32.241 UTC 6097 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [203] with 26 transaction(s) in 170ms (state_validation=10ms block_and_pvtdata_commit=107ms state_commit=23ms) commitHash=[3e7e81ad9b408acc900fcad97cef0e546d7e96422e050b79279b3e456e9f459d]
+[34m2026-10-20 21:27:32.243 UTC 6098 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [204] from buffer channel=healthchannel
+[34m2026-10-20 21:27:32.267 UTC 6099 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [204] in 24ms
+[34m2026-10-20 21:27:32.408 UTC 609a INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [204] with 26 transaction(s) in 130ms (state_validation=9ms block_and_pvtdata_commit=80ms state_commit=19ms) commitHash=[56a7c1fe47885fa27e669a55b91345bf0731b2d04f68d789b14d8c0344905604]
+[34m2026-10-20 21:27:32.415 UTC 609b INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [205] from buffer channel=healthchannel
+[34m2026-10-20 21:27:32.433 UTC 609c INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [205] in 17ms
+[34m2026-10-20 21:27:33.459 UTC 609d INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [205] with 26 transaction(s) in 1014ms (state_validation=11ms block_and_pvtdata_commit=65ms state_commit=907ms) commitHash=[89127865087644ec84f76b4195eeb582fd431c3d3b99d357d11df65ba273474e]
+[34m2026-10-20 21:27:33.460 UTC 609e INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [206] from buffer channel=healthchannel
+[34m2026-10-20 21:27:33.479 UTC 609f INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [206] in 18ms
+[34m2026-10-20 21:27:33.632 UTC 60a0 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [206] with 26 transaction(s) in 138ms (state_validation=12ms block_and_pvtdata_commit=64ms state_commit=35ms) commitHash=[46eb5459f1897e0e8c0b9081b9204693b84e540b6813b2fa99e96cc7f443cab2]
+[34m2026-10-20 21:27:33.634 UTC 60a1 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [207] from buffer channel=healthchannel
+[34m2026-10-20 21:27:33.664 UTC 60a2 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [207] in 30ms
+[34m2026-10-20 21:27:33.826 UTC 60a3 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [207] with 26 transaction(s) in 150ms (state_validation=10ms block_and_pvtdata_commit=70ms state_commit=36ms) commitHash=[5a2e741c190d252eab08009232eb5279ff0a3029620ba19fa39507cb7b2a3dce]
+[34m2026-10-20 21:27:33.829 UTC 60a4 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [208] from buffer channel=healthchannel
+[34m2026-10-20 21:27:33.861 UTC 60a5 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [208] in 32ms
+[34m2026-10-20 21:27:34.025 UTC 60a6 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [208] with 26 transaction(s) in 151ms (state_validation=10ms block_and_pvtdata_commit=73ms state_commit=37ms) commitHash=[e7ec6ee9d04b25a5d3130f98ff4d0388729bb3957711642d5d752f86ebddfebb]
+[34m2026-10-20 21:27:34.027 UTC 60a7 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [209] from buffer channel=healthchannel
+[34m2026-10-20 21:27:34.065 UTC 60a8 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [209] in 38ms
+[34m2026-10-20 21:27:34.420 UTC 60a9 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [209] with 26 transaction(s) in 344ms (state_validation=9ms block_and_pvtdata_commit=82ms state_commit=117ms) commitHash=[f105c6f66caa9b97b9e5b06d302223ed586faa173642cecfec04b9c869c197ae]
+[34m2026-10-20 21:27:34.426 UTC 60aa INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [210] from buffer channel=healthchannel
+[34m2026-10-20 21:27:34.457 UTC 60ab INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [210] in 30ms
+[34m2026-10-20 21:27:35.038 UTC 60ac INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [210] with 26 transaction(s) in 569ms (state_validation=10ms block_and_pvtdata_commit=336ms state_commit=154ms) commitHash=[fa487b7443aefe191af4df391f3986147f324b78b02c76f6ff980123eb8728d5]
+[34m2026-10-20 21:27:35.040 UTC 60ad INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [211] from buffer channel=healthchannel
+[34m2026-10-20 21:27:35.066 UTC 60ae INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [211] in 26ms
+[34m2026-10-20 21:27:35.580 UTC 60af INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [211] with 26 transaction(s) in 500ms (state_validation=9ms block_and_pvtdata_commit=264ms state_commit=103ms) commitHash=[5603d2588166dc44e466f5e18b3bb85e0ba11b3e792825b4eef27569f4e2b542]
+[34m2026-10-20 21:27:35.581 UTC 60b0 INFO[0m [gossip.privdata] [34;1mStoreBlock[0m -> Received block [212] from buffer channel=healthchannel
+[34m2026-10-20 21:27:35.593 UTC 60b1 INFO[0m [committer.txvalidator] [34;1mValidate[0m -> [healthchannel] Validated block [212] in 12ms
+[34m2026-10-20 21:27:36.050 UTC 60b2 INFO[0m [kvledger] [34;1mcommit[0m -> [healthchannel] Committed block [212] with 9 transaction(s) in 451ms (state_validation=5ms block_and_pvtdata_commit=229ms state_commit=93ms) commitHash=[0883bd86e86eedd492e577c141ebb89627a3b3240b573c89cb0d2fb62cb459e7]
