@@ -163,6 +163,9 @@ Each sweep prints where it writes its results. Section, table and figure numbers
 | E3: function cost | `experiments/benchmarks/run.sh` (needs a benchmark build, see below) | All 21 healthcare functions, Substrate benchmarking tool | Section 5.7, Table 15 |
 | Fabric baseline | `sg docker -c "experiments/fabric/sweep.sh"` | 10–1,000 tx/s × 3 repetitions, block-setting variants, capacity, Caliper check | Section 5.8, Tables 16–18 |
 | Resource use | `sg docker -c "experiments/resources/sweep.sh"` | CPU and memory of Substrate (3 nodes) and Fabric at 50 and 200 tx/s × 3 repetitions | Section 5.8, Table 18 |
+| Fairness: 2 s blocks | `experiments/fairness/build_2s.sh`, then `PARTS=s2 experiments/fairness/sweep.sh` | Substrate with 2 s blocks and the per-block limits divided by 3, 10–400 tx/s × 3 | Section 5.8, Table 19 |
+| Fairness: Fabric failures | `PARTS=ffaults experiments/fairness/sweep.sh` | Fabric on four Raft orderers: follower, leader, 2 of 4 orderers or one peer stopped for 60 s, × 3 | Section 5.8, Table 20 |
+| Equivocating authorities | `PARTS=equiv experiments/fairness/sweep.sh` | A second node with the same authority keys (1 of 5, 2 of 7) for 60 s, × 3, with a finalized-hash safety check | Section 5.5.1 |
 
 Running `experiments/e4/sweep.sh` or `experiments/e5/sweep.sh` without `PARTS` runs all of its parts.
 Every sweep accepts environment variables to make it smaller, which is the quickest way to test the setup:
@@ -226,6 +229,7 @@ To aggregate a new run, pass the folder its sweep wrote, for example
 | `e6-network-delay/` | Runs with 0, 25 and 100 ms of added delay |
 | `fabric-baseline/` | Fabric runs, including the Caliper check |
 | `resources/` | Resource-use samples per run and `summary.txt` (from `experiments/resources/aggregate.py`) |
+| `fairness/` | 2 s blocks, Fabric failures, equivocation and four-orderer runs; `fairness.md` has the tables (from `experiments/analysis/aggregate_fairness.py`) |
 | `analysis/` | Block-model fit, all tables (`tables.md`) and all figures |
 
 Each sweep folder contains a `sweep.txt` with the git commit, settings and clock status of that sweep,

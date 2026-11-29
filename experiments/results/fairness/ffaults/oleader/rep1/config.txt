@@ -1,0 +1,4 @@
+case=oleader rate=10 duration=180 fault_at=60 recover_at=120
+raft leader before fault: orderer4.example.com
+stopped: orderer4.example.com
+raft leader after restart: orderer2.example.com

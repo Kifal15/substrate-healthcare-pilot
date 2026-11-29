@@ -1,0 +1,16 @@
+--- fairness pass
+commit: 73885f23913d3297fb070e2023982484f769acb9
+parts: s2 ffaults equiv fraft4  reps: 3  s2 rates: 10 25 50 100 200 300 400
+node-2s sha256: c580ad952252a540
+started: 2026-11-29T03:48:57+08:00
+  System time     : 0.000088675 seconds slow of NTP time
+  Frequency       : 7.313 ppm slow
+finished: 2026-11-29T09:00:32+08:00
+--- fairness pass
+commit: 73885f23913d3297fb070e2023982484f769acb9
+parts: s2  reps: 3  s2 rates: 225 250
+node-2s sha256: c580ad952252a540
+started: 2026-11-29T09:00:55+08:00
+  System time     : 1.188525677 seconds slow of NTP time
+  Frequency       : 6.386 ppm slow
+finished: 2026-11-29T09:29:14+08:00

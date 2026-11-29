@@ -1,0 +1,137 @@
+{
+  "label": "fabric faults case=o2",
+  "platform": "fabric-2.5.16",
+  "workload": "record-offchain",
+  "recordSizeBytes": null,
+  "durationS": 180,
+  "workers": 8,
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 272.9232412109375,
+    "wallElapsedS": 272.923,
+    "driftPct": -0.00008838050450733595
+  },
+  "startedAt": "2026-11-29T02:33:57.222Z",
+  "counts": {
+    "planned": 1800,
+    "submitted": 1800,
+    "rpcRejected": 676,
+    "included": 1119,
+    "finalized": 1119,
+    "dispatchSucceeded": 1119,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 5
+  },
+  "rpcErrors": {
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp 172.18.0.4:7056:": 2,
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup orderer3": 358,
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup orderer4": 314,
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp 172.18.0.7:7058:": 2
+  },
+  "invalidCodes": {},
+  "offeredRateTps": 10,
+  "achievedSubmitRateTps": 10.005545078836748,
+  "throughput": {
+    "steady": {
+      "successfulTxs": 1079,
+      "blocks": 52,
+      "spanS": 175.94900463867188,
+      "tps": 6.132458675829566
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 1119,
+      "mean": 1.4896085771248744,
+      "sd": 1.5324149748811449,
+      "min": 0.093054931640625,
+      "p50": 1.2157841796875,
+      "p95": 4.416797607421875,
+      "p99": 8.855823974609375,
+      "max": 10.05677880859375
+    },
+    "finality": {
+      "n": 1119,
+      "mean": 1.4896085771248744,
+      "sd": 1.5324149748811449,
+      "min": 0.093054931640625,
+      "p50": 1.2157841796875,
+      "p95": 4.416797607421875,
+      "p99": 8.855823974609375,
+      "max": 10.05677880859375
+    },
+    "endorse": {
+      "n": 1119,
+      "mean": 0.023294099127639106,
+      "sd": 0.020512957097187465,
+      "min": 0.015046630859375,
+      "p50": 0.021197021484375,
+      "p95": 0.026614990234375,
+      "p99": 0.04259521484375,
+      "max": 0.2778759765625
+    },
+    "order": {
+      "n": 1119,
+      "mean": 0.08935764681600479,
+      "sd": 0.7509005109356407,
+      "min": 0.005262939453125,
+      "p50": 0.007814453125,
+      "p95": 0.01066552734375,
+      "p99": 7.00991064453125,
+      "max": 7.015291015625
+    },
+    "commitWait": {
+      "n": 1119,
+      "mean": 1.3769568311812304,
+      "sd": 1.2882632773435039,
+      "min": 0.066917724609375,
+      "p50": 1.185325439453125,
+      "p95": 3.125375244140625,
+      "p99": 7.454200927734375,
+      "max": 9.836673583984375
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 54,
+    "extrinsics": {
+      "n": 54,
+      "mean": 20.72222222222222,
+      "sd": 2.2854475360969397,
+      "min": 8,
+      "p50": 21,
+      "p95": 21,
+      "p99": 25,
+      "max": 29
+    },
+    "sizeBytes": {
+      "n": 54,
+      "mean": 115775.75925925926,
+      "sd": 12651.668938956253,
+      "min": 45350,
+      "p50": 117311,
+      "p95": 117320,
+      "p99": 139460,
+      "max": 161601
+    }
+  },
+  "blockIntervalS": {
+    "n": 53,
+    "mean": 3.3594432257886204,
+    "sd": 10.458528593876443,
+    "min": 0.02719140625,
+    "p50": 2.0936181640625,
+    "p95": 2.116498046875,
+    "p99": 2.1192275390625,
+    "max": 77.96735229492188
+  },
+  "txBytes": {
+    "n": 1800,
+    "mean": 1428,
+    "sd": 0,
+    "min": 1428,
+    "p50": 1428,
+    "p95": 1428,
+    "p99": 1428,
+    "max": 1428
+  }
+}

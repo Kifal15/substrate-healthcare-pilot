@@ -1,0 +1,140 @@
+{
+  "label": "fabric faults case=p1",
+  "platform": "fabric-2.5.16",
+  "workload": "record-offchain",
+  "recordSizeBytes": null,
+  "durationS": 180,
+  "workers": 8,
+  "monitorErrors": 0,
+  "clock": {
+    "monotonicElapsedS": 184.62641650390626,
+    "wallElapsedS": 184.627,
+    "driftPct": 0.0003160414987189304
+  },
+  "startedAt": "2026-11-28T23:30:04.252Z",
+  "counts": {
+    "planned": 1800,
+    "submitted": 1800,
+    "rpcRejected": 620,
+    "included": 1180,
+    "finalized": 1180,
+    "dispatchSucceeded": 1180,
+    "dispatchFailed": 0,
+    "acceptedNotFinalized": 0
+  },
+  "rpcErrors": {
+    "error in simulation: failed to execute transaction 98d71e0aec049bb05ce0d691449be4dacdf940c324eb94d39122345d9066ab91: cou": 1,
+    "error in simulation: failed to execute transaction c1b91367ab57d194b120556b74f27ec9bdb69bbe99ffec3f186bf82df1eb5180: cou": 1,
+    "error in simulation: failed to execute transaction cc4726d63d4434555ae983aba8574088977e2ea1ff186fb99506ed44f3a6a40d: cou": 1,
+    "error in simulation: failed to execute transaction 762d037692bdb68b6a8af14808536126daf85082b663000b26171eeb24f8b0a9: cou": 1,
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp 172.18.0.7:9051:": 3,
+    "rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup peer0.or": 39,
+    "9 FAILED_PRECONDITION: no combination of peers can be derived which satisfy the endorsement policy: no peer combination ": 574
+  },
+  "invalidCodes": {},
+  "offeredRateTps": 10,
+  "achievedSubmitRateTps": 10.00557383800072,
+  "throughput": {
+    "steady": {
+      "successfulTxs": 1152,
+      "blocks": 56,
+      "spanS": 177.1637548828125,
+      "tps": 6.502458704163314
+    }
+  },
+  "latencyS": {
+    "inclusion": {
+      "n": 1180,
+      "mean": 1.145371824516684,
+      "sd": 0.6118394533140245,
+      "min": 0.094452880859375,
+      "p50": 1.1262392578125,
+      "p95": 2.10022900390625,
+      "p99": 2.137648681640625,
+      "max": 2.9245419921875
+    },
+    "finality": {
+      "n": 1180,
+      "mean": 1.145371824516684,
+      "sd": 0.6118394533140245,
+      "min": 0.094452880859375,
+      "p50": 1.1262392578125,
+      "p95": 2.10022900390625,
+      "p99": 2.137648681640625,
+      "max": 2.9245419921875
+    },
+    "endorse": {
+      "n": 1180,
+      "mean": 0.02686585114042639,
+      "sd": 0.04690470025303491,
+      "min": 0.015192138671875,
+      "p50": 0.021625732421875,
+      "p95": 0.027873046875,
+      "p99": 0.251671875,
+      "max": 0.836920654296875
+    },
+    "order": {
+      "n": 1180,
+      "mean": 0.008273623502052432,
+      "sd": 0.001501852590520611,
+      "min": 0.00537353515625,
+      "p50": 0.008089599609375,
+      "p95": 0.010531494140625,
+      "p99": 0.0126044921875,
+      "max": 0.0200478515625
+    },
+    "commitWait": {
+      "n": 1180,
+      "mean": 1.1102323498742055,
+      "sd": 0.6027318859684233,
+      "min": 0.06623974609375,
+      "p50": 1.096171142578125,
+      "p95": 2.066894287109375,
+      "p99": 2.08389208984375,
+      "max": 2.10876513671875
+    }
+  },
+  "blocksDuringLoad": {
+    "count": 58,
+    "extrinsics": {
+      "n": 58,
+      "mean": 20.344827586206897,
+      "sd": 3.2528083636226928,
+      "min": 4,
+      "p50": 21,
+      "p95": 21,
+      "p99": 23,
+      "max": 29
+    },
+    "sizeBytes": {
+      "n": 58,
+      "mean": 113764.29310344828,
+      "sd": 18018.886948907122,
+      "min": 23220,
+      "p50": 117391,
+      "p95": 117399,
+      "p99": 128475,
+      "max": 161708
+    }
+  },
+  "blockIntervalS": {
+    "n": 57,
+    "mean": 3.1447682719983554,
+    "sd": 8.102069620464416,
+    "min": 1.9928583984375,
+    "p50": 2.091309326171875,
+    "p95": 2.1112587890625,
+    "p99": 2.13368212890625,
+    "max": 63.24013305664062
+  },
+  "txBytes": {
+    "n": 1800,
+    "mean": 1432,
+    "sd": 0,
+    "min": 1432,
+    "p50": 1432,
+    "p95": 1432,
+    "p99": 1432,
+    "max": 1432
+  }
+}

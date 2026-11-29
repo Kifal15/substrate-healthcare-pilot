@@ -8,6 +8,8 @@
 # (majority of organisations, i.e. both peers endorse).
 #
 # Profiles set the orderer's block cutting:
+#   raft4     the matched settings on a network of four etcdraft orderers (orderer..orderer4),
+#             so that ordering survives one crashed orderer; used for the fault tests
 #   default   stock test network: BatchTimeout 2s, MaxMessageCount 10, PreferredMaxBytes 512 KB
 #   matched   block budget comparable to Substrate's 3.75 MiB normal-class limit:
 #             BatchTimeout 2s, MaxMessageCount 2000, PreferredMaxBytes 4 MB, AbsoluteMaxBytes 10 MB;
@@ -31,7 +33,8 @@ down)
 up) ;;
 *) echo "usage: network.sh up <default|matched> | down" >&2; exit 1 ;;
 esac
-PROFILE=${2:?profile: default|matched}
+PROFILE=${2:?profile: default|matched|raft4}
+BFTFLAG=""
 
 [[ -d "$NET" ]] && (cd "$NET" && ./network.sh down > /dev/null 2>&1 || true)
 rm -rf "$NET"
@@ -62,13 +65,17 @@ s = s.replace(anchor, anchor + "      - CORE_PEER_LIMITS_CONCURRENCY_GATEWAYSERV
 open(p, "w").write(s)
 EOF
 	;;
+raft4)
+	python3 "$HERE/raft4_patch.py" "$NET"
+	BFTFLAG=-bft
+	;;
 *) echo "unknown profile $PROFILE" >&2; exit 1 ;;
 esac
 grep -E "BatchTimeout|MaxMessageCount|AbsoluteMaxBytes|PreferredMaxBytes" configtx/configtx.yaml | sed 's/^ */  /'
 # grep -c exits 1 when nothing matches (the default profile), which set -e would treat as fatal.
 echo "  peers with raised gateway limit: $(grep -c "GATEWAYSERVICE" compose/compose-test-net.yaml || true)"
 
-./network.sh up createChannel -c "$CHANNEL" > "$NET/up.log" 2>&1 || { tail -30 "$NET/up.log"; exit 1; }
+./network.sh up createChannel ${BFTFLAG:-} -c "$CHANNEL" > "$NET/up.log" 2>&1 || { tail -30 "$NET/up.log"; exit 1; }
 ./network.sh deployCC -c "$CHANNEL" -ccn "$CC_NAME" -ccp "$HERE/chaincode" -ccl go > "$NET/deploy.log" 2>&1 \
 	|| { tail -30 "$NET/deploy.log"; exit 1; }
 echo "fabric network up: profile=$PROFILE channel=$CHANNEL chaincode=$CC_NAME"
