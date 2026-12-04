@@ -16,6 +16,8 @@ The template's own notes are in `docs/solochain-template-README.md`.
 | `experiments/network/` | Start and stop local 3/5/7-authority networks |
 | `experiments/e1` … `e6/`, `benchmarks/` | One folder per experiment |
 | `experiments/fabric/` | Hyperledger Fabric baseline: chaincode, network, load generator, Caliper |
+| `experiments/resources/` | CPU and memory use of Substrate and Fabric under the same load |
+| `experiments/fairness/` | Fairness checks: 2 s blocks, Fabric failures on four orderers, equivocating authorities |
 | `experiments/crypto/` | Client-side envelope encryption (AES-256-GCM + ECIES) |
 | `experiments/analysis/` | Aggregation, model fit, tables and figures (Python) |
 | `experiments/results/` | The results reported in the paper (per-transaction `txs.csv` files are not included) |
@@ -116,6 +118,23 @@ sg docker -c 'PARTS="rates" RATES="50" REPS=1 experiments/fabric/sweep.sh'   # q
 
 The Fabric load generator runs 8 worker processes; a single process cannot sign fast enough
 above about 200 tx/s.
+
+### Resource use and fairness checks (Section 5.5.1, Section 5.8, Tables 18–20)
+
+```bash
+sg docker -c "experiments/resources/sweep.sh"        # CPU and memory, Substrate (3 nodes) and Fabric, 50 and 200 tx/s x 3 reps
+python3 experiments/resources/aggregate.py ~/results/resources/<run-folder>
+
+experiments/fairness/build_2s.sh                     # builds ~/bin/node-2s (2 s blocks, per-block limits / 3)
+PARTS="s2"      experiments/fairness/sweep.sh        # Substrate with 2 s blocks, 10-400 tx/s
+PARTS="ffaults" experiments/fairness/sweep.sh        # Fabric, 4 Raft orderers: follower, leader, 2 orderers or a peer down
+PARTS="equiv"   experiments/fairness/sweep.sh        # 1 of 5 and 2 of 7 authorities equivocating, with a finalized-hash check
+PARTS="fraft4"  experiments/fairness/sweep.sh        # Fabric on 4 orderers at 50 and 200 tx/s
+python3 experiments/analysis/aggregate_fairness.py ~/results/fairness   # writes fairness.md
+```
+
+All four fairness parts run by default (`REPS=3`); results go to `~/results/fairness`. The Fabric
+parts call Docker through `sg docker` themselves.
 
 ## 7. Clock accuracy (important for latency results)
 

@@ -62,7 +62,11 @@ Measured on one machine (see [Test environment](#test-environment)); full detail
 | Node failures | Finality stops only when one-third or more of the authority nodes fail; no transaction was lost, and finality resumed 5.0 to 5.6 s after recovery |
 | Overload | At about twice the capacity, every node still answered 95% of requests within 1.5 ms |
 | Network delay | 100 ms added in each direction increased the median finality time by less than 0.8 s |
+| Misbehaving authorities | With 1 of 5 or 2 of 7 authorities equivocating (a second node signing with the same keys), finality never fell more than 3 blocks behind, every honest node finalised the same blocks, and every transaction completed |
 | Fabric baseline | Fabric handled about 564 off-chain records per second with a median commit time of 1.1 to 1.3 s; Substrate used about 24 times less block space per transaction |
+| Fairer comparison: 2 s blocks | With 2 s blocks and the same capacity per second, Substrate's median finality time fell to 6.4 to 6.8 s (inclusion 1.0 to 1.5 s) up to 225 tx/s, and capacity stayed at 233 tx/s |
+| Fairer comparison: Fabric failures | On four Raft orderers, losing one orderer (follower or leader) was tolerated; losing 2 of 4 orderers or one of the two endorsing peers stopped commits, and only 60.5% and 65.6% of transactions completed |
+| Resource use | At 50 / 200 tx/s the whole network used 45 / 96% of one CPU core for Substrate (3 nodes) and 85 / 301% for Fabric; memory 589 / 675 MiB and 380 / 754 MiB |
 
 ## Repository layout
 
@@ -80,6 +84,8 @@ Measured on one machine (see [Test environment](#test-environment)); full detail
 │   ├── e6/                    Added network delay (network namespaces + tc netem)
 │   ├── benchmarks/            Runtime benchmarks of the healthcare functions
 │   ├── fabric/                Hyperledger Fabric baseline: chaincode, network, load generator, Caliper
+│   ├── resources/             CPU and memory use of Substrate and Fabric under the same load
+│   ├── fairness/              2 s blocks, Fabric failures on four orderers, equivocating authorities
 │   ├── crypto/                Client-side envelope encryption
 │   ├── analysis/              Aggregation, model fit, tables and figures (Python)
 │   └── results/               Results reported in the paper
